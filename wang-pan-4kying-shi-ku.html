@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="国漫与电影 4K 网盘链接库，点卡片直接打开夸克链接。">
+<link rel="icon" href="data:,">
+<link rel="dns-prefetch" href="https://pan.quark.cn">
+<link rel="preconnect" href="https://pan.quark.cn">
+<title>网盘4K影视库</title>
+<style>
+  :root{
+    --bg:#f4f1ea; --panel:#fffdf8; --ink:#1c1a16; --muted:#655f52;
+    --line:#ddd5c3; --accent:#b45309; --accent-ink:#fff7ed;
+    --chip:#efe9db; --ok:#166534; --ok-bg:#dcfce7; --wait:#92400e; --wait-bg:#fef3c7;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121110; --panel:#1d1b18; --ink:#f3efe6; --muted:#b3ab9c;
+      --line:#38332a; --accent:#f59e0b; --accent-ink:#1c1405;
+      --chip:#29261f; --ok:#86efac; --ok-bg:#17351f; --wait:#fcd34d; --wait-bg:#3a2c10;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    line-height:1.5;
+  }
+  button,input{font:inherit}
+  button{min-height:42px;cursor:pointer}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .wrap{max-width:1120px;margin:0 auto;padding:18px 14px 48px}
+
+  header{padding:6px 2px 14px}
+  h1{margin:0;font-size:clamp(30px,7vw,44px);letter-spacing:.02em;line-height:1.15;font-weight:800}
+  h1 .k{color:var(--accent)}
+  .sub{margin:8px 0 0;color:var(--muted);font-size:15px}
+  .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 13px;font-size:14px}
+  .stat b{font-size:18px;margin-right:4px}
+  .stat span{color:var(--muted)}
+
+  .toolbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 9px}
+  .search{position:relative}
+  .search input{
+    width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;
+    background:var(--panel);color:var(--ink);padding:0 44px 0 15px;font-size:16px;
+  }
+  .search input:focus{border-color:var(--accent)}
+  .search .clear{
+    position:absolute;right:4px;top:50%;transform:translateY(-50%);
+    width:40px;height:40px;min-height:40px;border:0;border-radius:9px;
+    background:transparent;color:var(--muted);font-size:18px;display:none;
+  }
+  .search.has .clear{display:block}
+  .tabs{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
+  .tab{
+    border:1px solid var(--line);background:var(--panel);color:var(--ink);
+    border-radius:999px;padding:0 17px;font-size:15px;
+  }
+  .tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+
+  section{margin-top:24px}
+  section[hidden],.card[hidden]{display:none}
+  .sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:11px;flex-wrap:wrap}
+  h2{margin:0;font-size:21px;font-weight:800}
+  .sec-head span{color:var(--muted);font-size:14px}
+
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  @media (min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}}
+  @media (min-width:960px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    overflow:hidden;display:flex;flex-direction:column;
+  }
+  .cover{
+    aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:space-between;
+    padding:11px;color:#fff;text-decoration:none;-webkit-tap-highlight-color:transparent;
+  }
+  a.cover:active{opacity:.85}
+  .cover .cat{font-size:12px;letter-spacing:.16em;opacity:.92}
+  .cover .big{font-size:clamp(22px,5.6vw,32px);font-weight:800;line-height:1.2;letter-spacing:.03em;word-break:break-all}
+  .cover .hint{font-size:12px;font-weight:700;opacity:.95}
+  .c1{background:#7c2d12}.c2{background:#14532d}.c3{background:#713f12}.c4{background:#1e3a5f}
+  .c5{background:#701a2e}.c6{background:#831843}.c7{background:#134e4a}.c8{background:#7f1d1d}
+  .c9{background:#365314}.c10{background:#0c4a6e}.c11{background:#9a3412}.c12{background:#292524}
+  .c13{background:#164e63}.c14{background:#500724}.c15{background:#052e16}.c16{background:#451a03}
+  .pending .cover{opacity:.72}
+
+  .body{padding:11px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .title{font-size:16px;font-weight:700;line-height:1.35}
+  .title a{text-decoration:none}
+  .meta{color:var(--muted);font-size:13px;line-height:1.55}
+  .badges{display:flex;flex-wrap:wrap;gap:6px}
+  .badge{font-size:12px;border-radius:999px;padding:2px 9px;background:var(--chip)}
+  .badge.ok{background:var(--ok-bg);color:var(--ok);font-weight:700}
+  .badge.wait{background:var(--wait-bg);color:var(--wait);font-weight:700}
+  .url{
+    display:block;font-size:12px;line-height:1.45;color:var(--accent);
+    word-break:break-all;text-decoration:underline;text-underline-offset:2px;
+    padding:2px 0;
+  }
+  .actions{display:flex;gap:7px;margin-top:auto;padding-top:4px}
+  .open-btn,.copy-btn,.wait-btn{
+    flex:1;min-height:42px;display:flex;align-items:center;justify-content:center;
+    border-radius:9px;font-size:14px;padding:0 5px;white-space:nowrap;text-decoration:none;
+  }
+  .open-btn{background:var(--accent);color:var(--accent-ink);font-weight:700;border:1px solid var(--accent)}
+  .copy-btn{border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+  .copy-btn.done{background:var(--ok-bg);color:var(--ok);border-color:transparent;font-weight:700}
+  .wait-btn{border:1px dashed var(--line);color:var(--muted);font-size:13px}
+
+  .empty{display:none;text-align:center;color:var(--muted);padding:44px 16px;font-size:15px}
+  .note{
+    margin-top:32px;border:1px solid var(--line);background:var(--panel);
+    border-radius:14px;padding:15px;font-size:14px;color:var(--muted);line-height:1.7;
+  }
+  .note b{color:var(--ink)}
+  footer{margin-top:16px;text-align:center;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>网盘<span class="k">4K</span>影视库</h1>
+    <p class="sub">点卡片或「打开链接」，直接进夸克网盘。</p>
+    <div class="stats">
+      <div class="stat"><b>16</b><span>部有链接</span></div>
+      <div class="stat"><b>7</b><span>部国漫</span></div>
+      <div class="stat"><b>9</b><span>部电影</span></div>
+      <div class="stat"><b>6</b><span>部待补</span></div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="search" id="searchBox">
+      <input id="q" type="search" placeholder="搜片名，比如：遮天、流浪地球" aria-label="搜片名">
+      <button class="clear" id="clearBtn" type="button" aria-label="清空搜索">×</button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="分类">
+      <button class="tab" type="button" role="tab" aria-selected="true" data-filter="all">全部</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="anime">国漫</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="movie">电影</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-filter="pending">待补</button>
+    </div>
+  </div>
+
+  <main id="main">
+    <section data-section="anime">
+      <div class="sec-head"><h2>国漫追更</h2><span>每周追更 · 7 部</span></div>
+      <div class="grid">
+        <article class="card" data-cat="anime" data-search="遮天 第 140–192 集">
+          <a class="cover c1" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer" aria-label="打开遮天的夸克链接"><span class="cat">国漫</span><span class="big">遮天</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer">遮天</a></div>
+            <div class="meta">第 140–192 集</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/1bfba839254d</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/1bfba839254d">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="anime" data-search="斗罗大陆2 第 171–182 集">
+          <a class="cover c2" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer" aria-label="打开斗罗大陆2的夸克链接"><span class="cat">国漫</span><span class="big">斗罗大陆2</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer">斗罗大陆2</a></div>
+            <div class="meta">第 171–182 集</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/d672e79b5bac</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d672e79b5bac">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="anime" data-search="斗破苍穹 第 185–219 集 缺 190">
+          <a class="cover c3" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer" aria-label="打开斗破苍穹的夸克链接"><span class="cat">国漫</span><span class="big">斗破苍穹</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer">斗破苍穹</a></div>
+            <div class="meta">第 185–219 集（缺 190）</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/214b169d1f19</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/214b169d1f19">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="anime" data-search="完美世界 261 271">
+          <a class="cover c4" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer" aria-label="打开完美世界的夸克链接"><span class="cat">国漫</span><span class="big">完美世界</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer">完美世界</a></div>
+            <div class="meta">现有 3 个文件：261、261、271</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/1dcb3983463f</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/1dcb3983463f">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="anime" data-search="吞噬星空 第 243–253 集">
+          <a class="cover c5" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer" aria-label="打开吞噬星空的夸克链接"><span class="cat">国漫</span><span class="big">吞噬星空</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer">吞噬星空</a></div>
+            <div class="meta">第 243–253 集</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/c6824a25427c</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/c6824a25427c">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="anime" data-search="仙逆 135 136 142 148 149 150–162 164–170">
+          <a class="cover c6" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer" aria-label="打开仙逆的夸克链接"><span class="cat">国漫</span><span class="big">仙逆</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer">仙逆</a></div>
+            <div class="meta">135、136、142、148、149、150–162、164–170</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/7dfaa53d6bc3</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/7dfaa53d6bc3">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="anime" data-search="凡人修仙传 第 153–203 集">
+          <a class="cover c7" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer" aria-label="打开凡人修仙传的夸克链接"><span class="cat">国漫</span><span class="big">凡人修仙传</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer">凡人修仙传</a></div>
+            <div class="meta">第 153–203 集</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/72d938bd9b18</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/72d938bd9b18">复制链接</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-section="movie">
+      <div class="sec-head"><h2>电影</h2><span>4K 高码 · 9 部</span></div>
+      <div class="grid">
+        <article class="card" data-cat="movie" data-search="流浪地球2 4K 蓝光 DoVi HDR">
+          <a class="cover c8" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer" aria-label="打开流浪地球2的夸克链接"><span class="cat">电影</span><span class="big">流浪地球2</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer">流浪地球2</a></div>
+            <div class="meta">4K 蓝光 DoVi HDR · 19.5G</div>
+            <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/d2ed105d5c64</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d2ed105d5c64">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="热辣滚烫 4K 高码 60帧">
+          <a class="cover c9" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer" aria-label="打开热辣滚烫的夸克链接"><span class="cat">电影</span><span class="big">热辣滚烫</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer">热辣滚烫</a></div>
+            <div class="meta">4K 高码 60帧 · 25.1G</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/e2b3547434e9</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/e2b3547434e9">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="抓娃娃 两个 4K 版本">
+          <a class="cover c10" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer" aria-label="打开抓娃娃的夸克链接"><span class="cat">电影</span><span class="big">抓娃娃</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer">抓娃娃</a></div>
+            <div class="meta">两个 4K 版本 · 21.8G + 10.7G</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/437496260ea5</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/437496260ea5">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="封神第一部 4K HDR">
+          <a class="cover c11" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer" aria-label="打开封神第一部的夸克链接"><span class="cat">电影</span><span class="big">封神第一部</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer">封神第一部</a></div>
+            <div class="meta">4K HDR · 23G</div>
+            <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/102cf446fe83</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/102cf446fe83">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="疯狂动物城2 国 粤 英 三个 4K 版">
+          <a class="cover c12" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer" aria-label="打开疯狂动物城2的夸克链接"><span class="cat">电影</span><span class="big">疯狂动物城2</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer">疯狂动物城2</a></div>
+            <div class="meta">国 / 粤 / 英三个 4K 版 · 合计 29G</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/0740635d556f</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/0740635d556f">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="长安三万里 4K HDR 120fps">
+          <a class="cover c13" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer" aria-label="打开长安三万里的夸克链接"><span class="cat">电影</span><span class="big">长安三万里</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer">长安三万里</a></div>
+            <div class="meta">4K HDR 120fps · 13.4G</div>
+            <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/96cf7df18a80</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/96cf7df18a80">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="好东西 4K HDR DV">
+          <a class="cover c14" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer" aria-label="打开好东西的夸克链接"><span class="cat">电影</span><span class="big">好东西</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer">好东西</a></div>
+            <div class="meta">4K HDR DV · 6.7G</div>
+            <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/228a5cd154ab</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/228a5cd154ab">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="银河护卫队3 4K HDR 字幕">
+          <a class="cover c15" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer" aria-label="打开银河护卫队3的夸克链接"><span class="cat">电影</span><span class="big">银河护卫队3</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer">银河护卫队3</a></div>
+            <div class="meta">4K HDR · 29.5G + 字幕</div>
+            <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/10d5c59f61be</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/10d5c59f61be">复制链接</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-search="消失的她 4K 版">
+          <a class="cover c16" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer" aria-label="打开消失的她的夸克链接"><span class="cat">电影</span><span class="big">消失的她</span><span class="hint">点开夸克 ↗</span></a>
+          <div class="body">
+            <div class="title"><a href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer">消失的她</a></div>
+            <div class="meta">4K 版 · 17.4G</div>
+            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
+            <a class="url" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/3740912d1a8e</a>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer">打开链接</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/3740912d1a8e">复制链接</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-section="pending">
+      <div class="sec-head"><h2>待补清单</h2><span>重找后再入库 · 6 部</span></div>
+      <div class="grid">
+        <article class="card pending" data-cat="pending" data-search="唐探1900 链接已失效 待重找">
+          <div class="cover c11"><span class="cat">待补</span><span class="big">唐探1900</span><span class="hint">暂无链接</span></div>
+          <div class="body"><div class="title">唐探1900</div><div class="meta">链接已失效，待重找</div>
+          <div class="badges"><span class="badge wait">待补</span></div>
+          <div class="actions"><span class="wait-btn">链接待补</span><button class="copy-btn" type="button" data-copy="唐探1900">复制片名</button></div></div>
+        </article>
+        <article class="card pending" data-cat="pending" data-search="孤注一掷 链接已失效 待重找">
+          <div class="cover c4"><span class="cat">待补</span><span class="big">孤注一掷</span><span class="hint">暂无链接</span></div>
+          <div class="body"><div class="title">孤注一掷</div><div class="meta">链接已失效，待重找</div>
+          <div class="badges"><span class="badge wait">待补</span></div>
+          <div class="actions"><span class="wait-btn">链接待补</span><button class="copy-btn" type="button" data-copy="孤注一掷">复制片名</button></div></div>
+        </article>
+        <article class="card pending" data-cat="pending" data-search="飞驰人生2 链接已失效 待重找">
+          <div class="cover c3"><span class="cat">待补</span><span class="big">飞驰人生2</span><span class="hint">暂无链接</span></div>
+          <div class="body"><div class="title">飞驰人生2</div><div class="meta">链接已失效，待重找</div>
+          <div class="badges"><span class="badge wait">待补</span></div>
+          <div class="actions"><span class="wait-btn">链接待补</span><button class="copy-btn" type="button" data-copy="飞驰人生2">复制片名</button></div></div>
+        </article>
+        <article class="card pending" data-cat="pending" data-search="蜘蛛侠：纵横宇宙 链接已失效 待重找">
+          <div class="cover c8"><span class="cat">待补</span><span class="big">蜘蛛侠：纵横宇宙</span><span class="hint">暂无链接</span></div>
+          <div class="body"><div class="title">蜘蛛侠：纵横宇宙</div><div class="meta">链接已失效，待重找</div>
+          <div class="badges"><span class="badge wait">待补</span></div>
+          <div class="actions"><span class="wait-btn">链接待补</span><button class="copy-btn" type="button" data-copy="蜘蛛侠：纵横宇宙">复制片名</button></div></div>
+        </article>
+        <article class="card pending" data-cat="pending" data-search="浪浪山小妖怪 链接已失效 待重找">
+          <div class="cover c9"><span class="cat">待补</span><span class="big">浪浪山小妖怪</span><span class="hint">暂无链接</span></div>
+          <div class="body"><div class="title">浪浪山小妖怪</div><div class="meta">链接已失效，待重找</div>
+          <div class="badges"><span class="badge wait">待补</span></div>
+          <div class="actions"><span class="wait-btn">链接待补</span><button class="copy-btn" type="button" data-copy="浪浪山小妖怪">复制片名</button></div></div>
+        </article>
+        <article class="card pending" data-cat="pending" data-search="灌篮高手 链接已失效 待重找">
+          <div class="cover c10"><span class="cat">待补</span><span class="big">灌篮高手</span><span class="hint">暂无链接</span></div>
+          <div class="body"><div class="title">灌篮高手</div><div class="meta">链接已失效，待重找</div>
+          <div class="badges"><span class="badge wait">待补</span></div>
+          <div class="actions"><span class="wait-btn">链接待补</span><button class="copy-btn" type="button" data-copy="灌篮高手">复制片名</button></div></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <p class="empty" id="empty">没搜到这个片名，换个词试试。</p>
+
+  <div class="note">
+    <b>待补说明</b><br>
+    待补的 6 部电影链接已失效，需要重找后再入库。国漫早期集也还没补齐：斗破苍穹 1–184 及 190、凡人修仙传 1–152、斗罗大陆2 1–105 / 114–170、仙逆 1–134 等、吞噬星空 1–242、完美世界 1–243 及 286–288。
+  </div>
+  <footer>更新于 2026-12-07</footer>
+</div>
+
+<script>
+(function(){
+  var qEl = document.getElementById("q");
+  var searchBox = document.getElementById("searchBox");
+  var emptyEl = document.getElementById("empty");
+  var main = document.getElementById("main");
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
+  var sections = Array.prototype.slice.call(document.querySelectorAll("section[data-section]"));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var filter = "all";
+
+  function render(){
+    var q = qEl.value.trim().toLowerCase();
+    searchBox.classList.toggle("has", q.length > 0);
+    var shown = 0;
+    cards.forEach(function(card){
+      var ok = (filter === "all" || card.getAttribute("data-cat") === filter)
+        && (!q || card.getAttribute("data-search").toLowerCase().indexOf(q) !== -1);
+      card.hidden = !ok;
+      if (ok) shown++;
+    });
+    sections.forEach(function(sec){
+      var any = sec.querySelector(".card:not([hidden])");
+      sec.hidden = !any;
+    });
+    emptyEl.style.display = shown ? "none" : "block";
+  }
+
+  qEl.addEventListener("input", render);
+  document.getElementById("clearBtn").addEventListener("click", function(){
+    qEl.value = ""; render(); qEl.focus();
+  });
+  tabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      filter = tab.getAttribute("data-filter");
+      tabs.forEach(function(t){ t.setAttribute("aria-selected", t === tab ? "true" : "false"); });
+      render();
+    });
+  });
+
+  main.addEventListener("click", function(e){
+    var btn = e.target.closest ? e.target.closest(".copy-btn") : null;
+    if (!btn) return;
+    var text = btn.getAttribute("data-copy");
+    var old = btn.textContent;
+    function done(){
+      btn.textContent = "已复制"; btn.classList.add("done");
+      setTimeout(function(){ btn.textContent = old; btn.classList.remove("done"); }, 1400);
+    }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (err) {}
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
