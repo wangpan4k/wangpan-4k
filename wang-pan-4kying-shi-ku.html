@@ -92,9 +92,13 @@
     overflow:hidden;display:flex;flex-direction:column;
   }
   .cover{
+    position:relative;overflow:hidden;
     aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:space-between;
     padding:11px;color:#fff;text-decoration:none;-webkit-tap-highlight-color:transparent;
   }
+  .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 40%,rgba(0,0,0,0) 55%,rgba(0,0,0,.7));pointer-events:none}
+  .cover span{position:relative;z-index:1;text-shadow:0 1px 6px rgba(0,0,0,.65)}
   a.cover:active{opacity:.85}
   .cover .cat{font-size:12px;letter-spacing:.16em;opacity:.92}
   .cover .big{font-size:clamp(22px,5.6vw,32px);font-weight:800;line-height:1.2;letter-spacing:.03em;word-break:break-all}
@@ -205,7 +209,7 @@
       <div class="sec-head"><h2>国漫追更</h2></div>
       <div class="grid">
         <article class="card" data-cat="anime" data-search="遮天 第 140–193 集">
-          <a class="cover c1" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer" aria-label="打开遮天的夸克链接"><span class="cat">国漫</span><span class="big">遮天</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c1" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer" aria-label="打开遮天的夸克链接"><img src="posters/zhetian.jpg" alt="遮天海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer">遮天</a></div>
             <div class="meta">第 140–193 集</div>
@@ -218,7 +222,7 @@
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="斗罗大陆2 第 171–182 集">
-          <a class="cover c2" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer" aria-label="打开斗罗大陆2的夸克链接"><span class="cat">国漫</span><span class="big">斗罗大陆2</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c2" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer" aria-label="打开斗罗大陆2的夸克链接"><img src="posters/douluodalu2.jpg" alt="斗罗大陆2海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer">斗罗大陆2</a></div>
             <div class="meta">第 171–182 集</div>
@@ -231,7 +235,7 @@
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="斗破苍穹 第 185–219 集 缺 190">
-          <a class="cover c3" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer" aria-label="打开斗破苍穹的夸克链接"><span class="cat">国漫</span><span class="big">斗破苍穹</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c3" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer" aria-label="打开斗破苍穹的夸克链接"><img src="posters/doupocangqiong.jpg" alt="斗破苍穹海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer">斗破苍穹</a></div>
             <div class="meta">第 185–219 集（缺 190）</div>
@@ -244,7 +248,7 @@
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="完美世界 261 271">
-          <a class="cover c4" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer" aria-label="打开完美世界的夸克链接"><span class="cat">国漫</span><span class="big">完美世界</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c4" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer" aria-label="打开完美世界的夸克链接"><img src="posters/wanmeishijie.jpg" alt="完美世界海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer">完美世界</a></div>
             <div class="meta">现有 3 个文件：261、261、271</div>
@@ -257,7 +261,7 @@
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="吞噬星空 第 243–253 集">
-          <a class="cover c5" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer" aria-label="打开吞噬星空的夸克链接"><span class="cat">国漫</span><span class="big">吞噬星空</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c5" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer" aria-label="打开吞噬星空的夸克链接"><img src="posters/tunshixingkong.jpg" alt="吞噬星空海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer">吞噬星空</a></div>
             <div class="meta">第 243–253 集</div>
@@ -270,7 +274,7 @@
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="仙逆 135 136 142 148 149 150–162 164–170">
-          <a class="cover c6" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer" aria-label="打开仙逆的夸克链接"><span class="cat">国漫</span><span class="big">仙逆</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c6" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer" aria-label="打开仙逆的夸克链接"><img src="posters/xianni.jpg" alt="仙逆海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer">仙逆</a></div>
             <div class="meta">135、136、142、148、149、150–162、164–170</div>
@@ -281,7 +285,7 @@
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="凡人修仙传 第 153–203 集">
-          <a class="cover c7" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer" aria-label="打开凡人修仙传的夸克链接"><span class="cat">国漫</span><span class="big">凡人修仙传</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c7" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer" aria-label="打开凡人修仙传的夸克链接"><img src="posters/fanrenxiuxianchuan.jpg" alt="凡人修仙传海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer">凡人修仙传</a></div>
             <div class="meta">第 153–203 集</div>
@@ -440,7 +444,7 @@
       <div class="sec-head"><h2>新片 2024–2026</h2></div>
       <div class="grid">
         <article class="card" data-cat="movie" data-sub="new" data-search="热辣滚烫 4K 高码 60帧 喜剧">
-          <a class="cover c9" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer" aria-label="打开热辣滚烫的夸克链接"><span class="cat">电影</span><span class="big">热辣滚烫</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c9" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer" aria-label="打开热辣滚烫的夸克链接"><img src="posters/relaguntang.jpg" alt="热辣滚烫海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer">热辣滚烫</a></div>
             <div class="meta">4K 高码 60帧 · 25.1G</div>
@@ -451,7 +455,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="抓娃娃 两个 4K 版本 喜剧">
-          <a class="cover c10" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer" aria-label="打开抓娃娃的夸克链接"><span class="cat">电影</span><span class="big">抓娃娃</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c10" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer" aria-label="打开抓娃娃的夸克链接"><img src="posters/zhuawawa.jpg" alt="抓娃娃海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer">抓娃娃</a></div>
             <div class="meta">两个 4K 版本 · 21.8G + 10.7G</div>
@@ -462,7 +466,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="疯狂动物城2 国 粤 英 三个 4K 版 动画 喜剧">
-          <a class="cover c12" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer" aria-label="打开疯狂动物城2的夸克链接"><span class="cat">电影</span><span class="big">疯狂动物城2</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c12" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer" aria-label="打开疯狂动物城2的夸克链接"><img src="posters/fengkuangdongwucheng2.jpg" alt="疯狂动物城2海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer">疯狂动物城2</a></div>
             <div class="meta">国 / 粤 / 英三个 4K 版 · 合计 29G</div>
@@ -473,7 +477,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="好东西 4K HDR DV 喜剧 剧情">
-          <a class="cover c14" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer" aria-label="打开好东西的夸克链接"><span class="cat">电影</span><span class="big">好东西</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c14" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer" aria-label="打开好东西的夸克链接"><img src="posters/haodongxi.jpg" alt="好东西海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer">好东西</a></div>
             <div class="meta">4K HDR DV · 6.7G</div>
@@ -484,7 +488,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="浪浪山小妖怪 4K WEB-DL 动画 喜剧">
-          <a class="cover c2" href="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1" target="_blank" rel="noopener noreferrer" aria-label="打开浪浪山小妖怪的迅雷链接"><span class="cat">电影</span><span class="big">浪浪山小妖怪</span><span class="hint">迅雷下载 ↗</span></a>
+          <a class="cover c2" href="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1" target="_blank" rel="noopener noreferrer" aria-label="打开浪浪山小妖怪的迅雷链接"><img src="posters/langlangshan.jpg" alt="浪浪山小妖怪海报" loading="lazy"><span class="hint">迅雷下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1" target="_blank" rel="noopener noreferrer">浪浪山小妖怪</a></div>
             <div class="meta">4K WEB-DL · 2.6G</div>
@@ -528,7 +532,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="唐探1900 电影 喜剧 悬疑">
-          <a class="cover c11" href="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1" target="_blank" rel="noopener noreferrer" aria-label="打开唐探1900的迅雷链接"><span class="cat">电影</span><span class="big">唐探1900</span><span class="hint">迅雷下载 ↗</span></a>
+          <a class="cover c11" href="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1" target="_blank" rel="noopener noreferrer" aria-label="打开唐探1900的迅雷链接"><img src="posters/tangtan1900.jpg" alt="唐探1900海报" loading="lazy"><span class="hint">迅雷下载 ↗</span></a>
           <div class="body"><div class="title"><a href="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1" target="_blank" rel="noopener noreferrer">唐探1900</a></div><div class="meta">已存入迅雷</div>
             <div class="desc">唐仁、秦风穿越回 1900 年旧金山唐人街，唐探系列前传，喜剧加探案。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
@@ -536,7 +540,7 @@
           <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1">复制迅雷</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="飞驰人生2 电影 喜剧 赛车">
-          <a class="cover c3" href="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1" target="_blank" rel="noopener noreferrer" aria-label="打开飞驰人生2的迅雷链接"><span class="cat">电影</span><span class="big">飞驰人生2</span><span class="hint">迅雷下载 ↗</span></a>
+          <a class="cover c3" href="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1" target="_blank" rel="noopener noreferrer" aria-label="打开飞驰人生2的迅雷链接"><img src="posters/feichirensheng2.jpg" alt="飞驰人生2海报" loading="lazy"><span class="hint">迅雷下载 ↗</span></a>
           <div class="body"><div class="title"><a href="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1" target="_blank" rel="noopener noreferrer">飞驰人生2</a></div><div class="meta">磁力链接 txt · 1080p</div>
             <div class="desc">沈腾回归赛场，昔日车王带队再战巴音布鲁克，热血又搞笑的赛车喜剧。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
@@ -733,7 +737,7 @@
       <div class="sec-head"><h2>近年 2015–2023</h2></div>
       <div class="grid">
         <article class="card" data-cat="movie" data-sub="mid" data-search="流浪地球2 4K 蓝光 DoVi HDR 科幻">
-          <a class="cover c8" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer" aria-label="打开流浪地球2的夸克链接"><span class="cat">电影</span><span class="big">流浪地球2</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c8" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer" aria-label="打开流浪地球2的夸克链接"><img src="posters/liulangdiqiu2.jpg" alt="流浪地球2海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer">流浪地球2</a></div>
             <div class="meta">4K 蓝光 DoVi HDR · 19.5G</div>
@@ -746,7 +750,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="封神第一部 4K HDR 奇幻 神话">
-          <a class="cover c11" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer" aria-label="打开封神第一部的夸克链接"><span class="cat">电影</span><span class="big">封神第一部</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c11" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer" aria-label="打开封神第一部的夸克链接"><img src="posters/fengshen1.jpg" alt="封神第一部海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer">封神第一部</a></div>
             <div class="meta">4K HDR · 23G</div>
@@ -757,7 +761,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="长安三万里 4K HDR 120fps 动画 历史">
-          <a class="cover c13" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer" aria-label="打开长安三万里的夸克链接"><span class="cat">电影</span><span class="big">长安三万里</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c13" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer" aria-label="打开长安三万里的夸克链接"><img src="posters/changansanwanli.jpg" alt="长安三万里海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer">长安三万里</a></div>
             <div class="meta">4K HDR 120fps · 13.4G</div>
@@ -768,7 +772,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="银河护卫队3 4K HDR 字幕 科幻">
-          <a class="cover c15" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer" aria-label="打开银河护卫队3的夸克链接"><span class="cat">电影</span><span class="big">银河护卫队3</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c15" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer" aria-label="打开银河护卫队3的夸克链接"><img src="posters/yinhehuweidui3.jpg" alt="银河护卫队3海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer">银河护卫队3</a></div>
             <div class="meta">4K HDR · 29.5G + 字幕</div>
@@ -779,7 +783,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="消失的她 4K 版 悬疑">
-          <a class="cover c16" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer" aria-label="打开消失的她的夸克链接"><span class="cat">电影</span><span class="big">消失的她</span><span class="hint">夸克下载 ↗</span></a>
+          <a class="cover c16" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer" aria-label="打开消失的她的夸克链接"><img src="posters/xiaoshideta.jpg" alt="消失的她海报" loading="lazy"><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer">消失的她</a></div>
             <div class="meta">4K 版 · 17.4G</div>
@@ -790,7 +794,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="灌篮高手 4K 蓝光 DoVi 动画 运动">
-          <a class="cover c1" href="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1" target="_blank" rel="noopener noreferrer" aria-label="打开灌篮高手的迅雷链接"><span class="cat">电影</span><span class="big">灌篮高手</span><span class="hint">迅雷下载 ↗</span></a>
+          <a class="cover c1" href="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1" target="_blank" rel="noopener noreferrer" aria-label="打开灌篮高手的迅雷链接"><img src="posters/guanlangaoshou.jpg" alt="灌篮高手海报" loading="lazy"><span class="hint">迅雷下载 ↗</span></a>
           <div class="body">
             <div class="title"><a href="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1" target="_blank" rel="noopener noreferrer">灌篮高手</a></div>
             <div class="meta">4K 蓝光 DoVi · 26.5G</div>
@@ -801,7 +805,7 @@
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="孤注一掷 电影 犯罪">
-          <a class="cover c4" href="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1" target="_blank" rel="noopener noreferrer" aria-label="打开孤注一掷的迅雷链接"><span class="cat">电影</span><span class="big">孤注一掷</span><span class="hint">迅雷下载 ↗</span></a>
+          <a class="cover c4" href="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1" target="_blank" rel="noopener noreferrer" aria-label="打开孤注一掷的迅雷链接"><img src="posters/guzhuyizhi.jpg" alt="孤注一掷海报" loading="lazy"><span class="hint">迅雷下载 ↗</span></a>
           <div class="body"><div class="title"><a href="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1" target="_blank" rel="noopener noreferrer">孤注一掷</a></div><div class="meta">磁力链接 txt · 1080p</div>
             <div class="desc">揭露境外诈骗工厂的犯罪题材，张艺兴、金晨主演，2023 现象级票房。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
@@ -809,7 +813,7 @@
           <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1">复制迅雷</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="蜘蛛侠 纵横宇宙 电影 动画 科幻">
-          <a class="cover c8" href="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1" target="_blank" rel="noopener noreferrer" aria-label="打开蜘蛛侠：纵横宇宙的迅雷链接"><span class="cat">电影</span><span class="big">蜘蛛侠：纵横宇宙</span><span class="hint">迅雷下载 ↗</span></a>
+          <a class="cover c8" href="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1" target="_blank" rel="noopener noreferrer" aria-label="打开蜘蛛侠：纵横宇宙的迅雷链接"><img src="posters/zhizhuxia.jpg" alt="蜘蛛侠：纵横宇宙海报" loading="lazy"><span class="hint">迅雷下载 ↗</span></a>
           <div class="body"><div class="title"><a href="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1" target="_blank" rel="noopener noreferrer">蜘蛛侠：纵横宇宙</a></div><div class="meta">磁力链接 txt · 1080p</div>
             <div class="desc">迈尔斯穿越多元宇宙，奥斯卡最佳动画长片，画风炸裂、口碑封神。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
