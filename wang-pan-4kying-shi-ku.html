@@ -57,6 +57,11 @@
     background:transparent;color:var(--muted);font-size:18px;display:none;
   }
   .search.has .clear{display:block}
+  .qiupian{margin:2px 0 12px}
+  .qiupian form{display:flex;gap:8px}
+  .qiupian input{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
+  .qiupian input:focus{outline:none;border-color:var(--accent)}
+  .qiupian button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
   .tabs{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
   .tab{
     border:1px solid var(--line);background:var(--panel);color:var(--ink);
@@ -132,6 +137,17 @@
     <h1>网盘<span class="k">4K</span>影视库</h1>
     <p class="sub">点卡片或「夸克下载」「迅雷下载」，直接进夸克或迅雷网盘。</p>
   </header>
+
+  <div class="qiupian">
+    <form action="https://formsubmit.co/sjh@muse.ai" method="POST">
+      <input type="hidden" name="_subject" value="求片：有人想看新片">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://wangpan4k.github.io/wangpan-4k/wang-pan-4kying-shi-ku.html">
+      <input type="text" name="片名" placeholder="想看什么片？输入片名，点求片" required maxlength="100" aria-label="求片片名">
+      <button type="submit">求片</button>
+    </form>
+  </div>
 
   <div class="toolbar">
     <div class="search" id="searchBox">
