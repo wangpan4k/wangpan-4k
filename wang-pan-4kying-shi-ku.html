@@ -62,6 +62,14 @@
   .qiupian input{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
   .qiupian input:focus{outline:none;border-color:var(--accent)}
   .qiupian button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
+  .qiupian-tip{margin:6px 2px 0;font-size:13px;color:var(--muted)}
+  .series-more{display:none;margin:0 0 14px;padding:12px 14px;border:1px dashed var(--border);border-radius:10px;background:var(--surface-muted)}
+  .series-more p{margin:0 0 8px;font-size:14px;color:var(--text)}
+  .series-more form{display:flex;gap:8px}
+  .series-more input[type=text]{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
+  .series-more input[type=text]:focus{outline:none;border-color:var(--accent)}
+  .series-more button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
+  .series-more .series-list{margin-bottom:10px}
   .tabs{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
   .tab{
     border:1px solid var(--line);background:var(--panel);color:var(--ink);
@@ -157,6 +165,7 @@
       <input type="text" name="片名" placeholder="想看什么片？输入片名，点求片" required maxlength="100" aria-label="求片片名">
       <button type="submit">求片</button>
     </form>
+    <p class="qiupian-tip">提交后一般 1-2 天内上架。</p>
   </div>
 
   <div class="toolbar">
@@ -176,6 +185,19 @@
       <button class="tab" type="button" role="tab" aria-selected="false" data-sub="mid">近年 2015–2023</button>
       <button class="tab" type="button" role="tab" aria-selected="false" data-sub="old">经典 2014 及以前</button>
     </div>
+  </div>
+
+  <div class="series-more" id="seriesMore">
+    <p id="seriesMoreTip"></p>
+    <div class="series-list" id="seriesMoreList"></div>
+    <form action="https://formsubmit.co/sjh@muse.ai" method="POST">
+      <input type="hidden" name="_subject" value="求片：有人想看新片">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://wangpan4k.github.io/wangpan-4k/wang-pan-4kying-shi-ku.html">
+      <input type="text" name="片名" id="seriesMoreQ" placeholder="片名" required maxlength="200" aria-label="求片片名">
+      <button type="submit">求片</button>
+    </form>
   </div>
 
   <main id="main">
@@ -1214,7 +1236,7 @@
 </section>
   </main>
   <div class="empty" id="empty">
-    <p>没找到这个片，点一下求片，我去帮你找。</p>
+    <p>没找到这个片，点一下求片，我去帮你找，一般 1-2 天内上架。</p>
     <form action="https://formsubmit.co/sjh@muse.ai" method="POST">
       <input type="hidden" name="_subject" value="求片：有人想看新片">
       <input type="hidden" name="_captcha" value="false">
@@ -1229,10 +1251,6 @@
     </div>
   </div>
 
-  <div class="note">
-    <b>待补说明</b><br>
-    待补：一斩苍穹（国漫）、两京十五日（分享生成失败，待重试）。孤注一掷、飞驰人生2、蜘蛛侠：纵横宇宙、哈利波特与密室、哈利波特与阿兹卡班的囚徒、指环王1：护戒使者、指环王3：王者归来、无间道、蜘蛛侠2、黑客帝国2：重装上阵已改成磁力链接 txt（迅雷）。国漫早期集也还没补齐：斗破苍穹 1–184 及 190、凡人修仙传 1–152、斗罗大陆2 1–105 / 114–170、仙逆 1–134 等、吞噬星空 1–242、完美世界 1–243 及 286–288。
-  </div>
   <footer>更新于 2026-12-08</footer>
 </div>
 
@@ -1297,6 +1315,29 @@
     }
   }
 
+  function missingParts(s){
+    var missing = [];
+    s.parts.forEach(function(p){
+      var found = false;
+      cards.forEach(function(card){
+        if (card.getAttribute("data-search").indexOf(p) !== -1) found = true;
+      });
+      if (!found) missing.push(p);
+    });
+    return missing;
+  }
+
+  function syncSeriesMoreInput(){
+    var eq = document.getElementById("seriesMoreQ");
+    var boxes = document.querySelectorAll("#seriesMoreList input[type=checkbox]:checked");
+    if (!eq) return;
+    if (boxes.length) {
+      var vals = [];
+      boxes.forEach(function(b){ vals.push(b.value); });
+      eq.value = vals.join("、");
+    }
+  }
+
   function render(){
     var q = qEl.value.trim().toLowerCase();
     searchBox.classList.toggle("has", q.length > 0);
@@ -1315,7 +1356,11 @@
       sec.hidden = !any;
     });
     emptyEl.style.display = shown ? "none" : "block";
+    var moreEl = document.getElementById("seriesMore");
+    var moreList = document.getElementById("seriesMoreList");
+    var moreTip = document.getElementById("seriesMoreTip");
     if (!shown) {
+      if (moreEl) moreEl.style.display = "none";
       var eq = document.getElementById("emptyQ");
       var box = document.getElementById("seriesBox");
       var list = document.getElementById("seriesList");
@@ -1342,6 +1387,36 @@
           list.innerHTML = "";
         }
       }
+    } else if (q && moreEl && moreList && moreTip) {
+      var s2 = findSeries(q);
+      if (s2) {
+        var miss = missingParts(s2);
+        if (miss.length) {
+          moreTip.textContent = "《" + s2.key + "》系列还缺这 " + miss.length + " 部，都勾上了，不想要的取消勾选，点一下一起求片：";
+          moreList.innerHTML = "";
+          miss.forEach(function(p){
+            var lab = document.createElement("label");
+            var cb = document.createElement("input");
+            cb.type = "checkbox";
+            cb.checked = true;
+            cb.value = p;
+            cb.addEventListener("change", syncSeriesMoreInput);
+            lab.appendChild(cb);
+            lab.appendChild(document.createTextNode(p));
+            moreList.appendChild(lab);
+          });
+          moreEl.style.display = "block";
+          syncSeriesMoreInput();
+        } else {
+          moreEl.style.display = "none";
+          moreList.innerHTML = "";
+        }
+      } else {
+        moreEl.style.display = "none";
+        moreList.innerHTML = "";
+      }
+    } else if (moreEl) {
+      moreEl.style.display = "none";
     }
   }
 
