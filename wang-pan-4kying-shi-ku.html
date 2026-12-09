@@ -70,6 +70,7 @@
   .qiupian input:focus{outline:none;border-color:var(--accent)}
   .qiupian button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
   .qiupian-tip{margin:6px 2px 0;font-size:13px;color:var(--muted)}
+  .qiupian-tip .copy-btn{flex:none;min-height:0;display:inline-flex;padding:3px 10px;font-size:12px;border-radius:7px;vertical-align:middle}
   .series-more{display:none;margin:0 0 14px;padding:12px 14px;border:1px dashed var(--border);border-radius:10px;background:var(--surface-muted)}
   .series-more p{margin:0 0 8px;font-size:14px;color:var(--text)}
   .series-more form{display:flex;gap:8px}
@@ -179,6 +180,7 @@
       <button type="submit">求片</button>
     </form>
     <p class="qiupian-tip">提交后一般 1-2 天内上架。</p>
+    <p class="qiupian-tip">也可以加我 QQ：<b>1942698936</b>，片子上了我直接告诉你。 <button class="copy-btn" type="button" data-copy="1942698936">复制 QQ 号</button></p>
   </div>
   <form id="deadlink-form" action="https://formsubmit.co/sjh@muse.ai" method="POST" style="display:none">
     <input type="hidden" name="_subject" id="deadSubject" value="链接失效">
@@ -2707,7 +2709,7 @@
       reportDead(title, disk);
     }
   });
-  main.addEventListener("click", function(e){
+  document.addEventListener("click", function(e){
     var btn = e.target.closest ? e.target.closest(".copy-btn") : null;
     if (!btn) return;
     var text = btn.getAttribute("data-copy");
