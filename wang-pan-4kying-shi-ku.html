@@ -132,6 +132,8 @@
   .open-btn{background:var(--accent);color:var(--accent-ink);font-weight:700;border:1px solid var(--accent)}
   .copy-btn{border:1px solid var(--line);background:var(--chip);color:var(--ink)}
   .copy-btn.done{background:var(--ok-bg);color:var(--ok);border-color:transparent;font-weight:700}
+  .dead-btn{flex:0 0 auto;min-height:30px;align-self:center;display:flex;align-items:center;justify-content:center;border-radius:8px;font-size:12px;padding:0 8px;white-space:nowrap;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+  .dead-btn:hover{color:var(--ink);border-color:var(--muted)}
   .wait-btn{border:1px dashed var(--line);color:var(--muted);font-size:13px}
 
   .empty{display:none;text-align:center;color:var(--muted);padding:44px 16px;font-size:15px}
@@ -171,6 +173,14 @@
     </form>
     <p class="qiupian-tip">提交后一般 1-2 天内上架。</p>
   </div>
+  <form id="deadlink-form" action="https://formsubmit.co/sjh@muse.ai" method="POST" style="display:none">
+    <input type="hidden" name="_subject" id="deadSubject" value="链接失效">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://wangpan4k.github.io/wangpan-4k/wang-pan-4kying-shi-ku.html">
+    <input type="hidden" name="片名" id="deadTitle" value="">
+    <input type="hidden" name="网盘" id="deadDisk" value="">
+  </form>
 
   <div class="toolbar">
     <div class="search" id="searchBox">
@@ -217,7 +227,7 @@
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/1bfba839254d</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8J0R6Gb4BoJvc6ZsP3moKRA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8J0R6Gb4BoJvc6ZsP3moKRA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/1bfba839254d">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/1bfba839254d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/1bfba839254d">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8J0R6Gb4BoJvc6ZsP3moKRA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8J0R6Gb4BoJvc6ZsP3moKRA1">复制迅雷</button></div>
           </div>
         </article>
@@ -230,7 +240,7 @@
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/d672e79b5bac</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8J0NvIpXBsBK5VuITckPgmA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8J0NvIpXBsBK5VuITckPgmA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d672e79b5bac">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d672e79b5bac" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d672e79b5bac">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8J0NvIpXBsBK5VuITckPgmA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8J0NvIpXBsBK5VuITckPgmA1">复制迅雷</button></div>
           </div>
         </article>
@@ -243,7 +253,7 @@
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/214b169d1f19</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8J0Kf_CSf3dGn2CQa5paytA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8J0Kf_CSf3dGn2CQa5paytA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/214b169d1f19">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/214b169d1f19" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/214b169d1f19">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8J0Kf_CSf3dGn2CQa5paytA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8J0Kf_CSf3dGn2CQa5paytA1">复制迅雷</button></div>
           </div>
         </article>
@@ -256,7 +266,7 @@
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/1dcb3983463f</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8J0HoAHiOKjn-720UPl6HYA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8J0HoAHiOKjn-720UPl6HYA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/1dcb3983463f">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/1dcb3983463f" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/1dcb3983463f">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8J0HoAHiOKjn-720UPl6HYA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8J0HoAHiOKjn-720UPl6HYA1">复制迅雷</button></div>
           </div>
         </article>
@@ -269,7 +279,7 @@
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/c6824a25427c</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8J0Eo53ezzW7mpx_HeCKxCA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8J0Eo53ezzW7mpx_HeCKxCA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/c6824a25427c">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/c6824a25427c" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/c6824a25427c">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8J0Eo53ezzW7mpx_HeCKxCA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8J0Eo53ezzW7mpx_HeCKxCA1">复制迅雷</button></div>
           </div>
         </article>
@@ -281,7 +291,7 @@
             <div class="desc">平凡少年王林以凡人之躯逆天改命，问道长生的修仙传奇，剧情扎实、口碑上乘。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/7dfaa53d6bc3</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/7dfaa53d6bc3">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/7dfaa53d6bc3" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/7dfaa53d6bc3">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="凡人修仙传 第 153–203 集">
@@ -293,7 +303,7 @@
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/72d938bd9b18</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8J0B5m-clJuQ6RW0eDTeQ0A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8J0B5m-clJuQ6RW0eDTeQ0A1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/72d938bd9b18">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/72d938bd9b18" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/72d938bd9b18">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8J0B5m-clJuQ6RW0eDTeQ0A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8J0B5m-clJuQ6RW0eDTeQ0A1">复制迅雷</button></div>
           </div>
         </article>
@@ -305,7 +315,7 @@
             <div class="desc">2026 年新番国漫，傲风重修武道一路逆袭的热血成长故事，夸克已存 14 集。</div>
             <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/539faa3695ce" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/539faa3695ce</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/539faa3695ce" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/539faa3695ce">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/539faa3695ce" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/539faa3695ce">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card pending" data-cat="anime" data-status="pending" data-search="一斩苍穹 国漫 EP21">
@@ -323,7 +333,7 @@
             <div class="desc">炼气十万年的徐阳，苟道修仙笑料不断的长寿国漫；夸克已存 EP401。</div>
             <div class="badges"><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/c64629322d96" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/c64629322d96</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/c64629322d96" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/c64629322d96">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/c64629322d96" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/c64629322d96">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="anime" data-search="一念永恒 国漫 完结季 S4E23">
@@ -334,7 +344,7 @@
             <div class="desc">白小纯的修仙逗比传奇，完结季持续更新中；夸克已存 S4E23。</div>
             <div class="badges"><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/0e0e4bbf12b9" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/0e0e4bbf12b9</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/0e0e4bbf12b9" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/0e0e4bbf12b9">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/0e0e4bbf12b9" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/0e0e4bbf12b9">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
       </div>
@@ -348,7 +358,7 @@
             <div class="desc">唐嫣、俞飞鸿、古力娜扎主演的都市女性群像剧，2026 年 12 月热榜第 1。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kaug5OtX0qWDTUXecLzjpA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kaug5OtX0qWDTUXecLzjpA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kaug5OtX0qWDTUXecLzjpA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kaug5OtX0qWDTUXecLzjpA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kaug5OtX0qWDTUXecLzjpA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kaug5OtX0qWDTUXecLzjpA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="drama" data-search="疾风劲草 2026 7集 悬疑">
           <a class="cover c6" href="https://pan.xunlei.com/s/VP8KaBIBAeL3lYL-dnOIMmf2A1" target="_blank" rel="noopener noreferrer" aria-label="打开疾风劲草的迅雷链接"><img src="posters/jifengjincao.jpg" alt="疾风劲草海报" loading="lazy"><span class="cat">电视剧</span><span class="big">疾风劲草</span><span class="hint">迅雷下载 ↗</span></a>
@@ -356,7 +366,7 @@
             <div class="desc">郭京飞、宋茜主演的悬疑犯罪剧，2026 年 12 月新剧。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KaBIBAeL3lYL-dnOIMmf2A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KaBIBAeL3lYL-dnOIMmf2A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KaBIBAeL3lYL-dnOIMmf2A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KaBIBAeL3lYL-dnOIMmf2A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KaBIBAeL3lYL-dnOIMmf2A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KaBIBAeL3lYL-dnOIMmf2A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="drama" data-search="我的有罪之人 2026 12集 豆瓣8.4">
           <a class="cover c7" href="https://pan.xunlei.com/s/VP8K_aVVFZ0IUCSrBAtMkssfA1" target="_blank" rel="noopener noreferrer" aria-label="打开我的有罪之人的迅雷链接"><img src="posters/wodeyouzuizhiren.jpg" alt="我的有罪之人海报" loading="lazy"><span class="cat">电视剧</span><span class="big">我的有罪之人</span><span class="hint">迅雷下载 ↗</span></a>
@@ -364,7 +374,7 @@
             <div class="desc">豆瓣 8.4 分的高口碑悬疑剧，2026 年 12 月热榜前三。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8K_aVVFZ0IUCSrBAtMkssfA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8K_aVVFZ0IUCSrBAtMkssfA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8K_aVVFZ0IUCSrBAtMkssfA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8K_aVVFZ0IUCSrBAtMkssfA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8K_aVVFZ0IUCSrBAtMkssfA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8K_aVVFZ0IUCSrBAtMkssfA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="drama" data-search="古乐风华录 2026 19集">
           <a class="cover c8" href="https://pan.xunlei.com/s/VP8KZypM8-kBqFX-RUsyStKUA1" target="_blank" rel="noopener noreferrer" aria-label="打开古乐风华录的迅雷链接"><img src="posters/gulefenghualu.jpg" alt="古乐风华录海报" loading="lazy"><span class="cat">电视剧</span><span class="big">古乐风华录</span><span class="hint">迅雷下载 ↗</span></a>
@@ -372,7 +382,7 @@
             <div class="desc">古风音乐题材热门剧，2026 年 12 月热榜第 4。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KZypM8-kBqFX-RUsyStKUA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KZypM8-kBqFX-RUsyStKUA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KZypM8-kBqFX-RUsyStKUA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KZypM8-kBqFX-RUsyStKUA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KZypM8-kBqFX-RUsyStKUA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KZypM8-kBqFX-RUsyStKUA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="drama" data-search="忘了我记得 2025 8集 豆瓣8.3">
           <a class="cover c9" href="https://pan.quark.cn/s/8a454fa197a6" target="_blank" rel="noopener noreferrer" aria-label="打开忘了我记得的夸克链接"><img src="posters/wanglewojide.jpg" alt="忘了我记得海报" loading="lazy"><span class="cat">电视剧</span><span class="big">忘了我记得</span><span class="hint">夸克下载 ↗</span></a>
@@ -383,7 +393,7 @@
             <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/8a454fa197a6" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/8a454fa197a6</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8KYrqLE2OE-YwxSO9R4LzSA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KYrqLE2OE-YwxSO9R4LzSA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/8a454fa197a6" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/8a454fa197a6">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/8a454fa197a6" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/8a454fa197a6">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KYrqLE2OE-YwxSO9R4LzSA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KYrqLE2OE-YwxSO9R4LzSA1">复制迅雷</button></div>
           </div>
         </article>
@@ -402,7 +412,7 @@
             <div class="desc">张译、张颂文主演的扫黑大剧，2023 年现象级爆款，豆瓣 8.5 分。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.xunlei.com/s/VP8KV5TEHZspHHNzwGOOo48EA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KV5TEHZspHHNzwGOOo48EA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KV5TEHZspHHNzwGOOo48EA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KV5TEHZspHHNzwGOOo48EA1">复制迅雷</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KV5TEHZspHHNzwGOOo48EA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KV5TEHZspHHNzwGOOo48EA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="御赐小仵作2 2026 39集">
@@ -413,7 +423,7 @@
             <div class="desc">仵作题材古装探案剧续作，39 集全已存夸克；压缩版，有 4K 版时替换。</div>
             <div class="badges"><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/3d049adccf2d" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/3d049adccf2d</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/3d049adccf2d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/3d049adccf2d">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/3d049adccf2d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/3d049adccf2d">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="伟大的长征 2026 豆瓣8.8">
@@ -424,7 +434,7 @@
             <div class="desc">豆瓣 8.8 分的长征题材史诗剧，夸克已存 4K HDR 版。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/aafa65eb1188" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/aafa65eb1188</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/aafa65eb1188" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/aafa65eb1188">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/aafa65eb1188" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/aafa65eb1188">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="生命树 2026 豆瓣8.4">
@@ -435,7 +445,7 @@
             <div class="desc">豆瓣 8.4 分的年代情感大剧，夸克已存 38 集。</div>
             <div class="badges"><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/9e7f18f149b0" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/9e7f18f149b0</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/9e7f18f149b0" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/9e7f18f149b0">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/9e7f18f149b0" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/9e7f18f149b0">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="繁花 2023 30集 豆瓣8.7 年代">
@@ -446,7 +456,7 @@
             <div class="desc">王家卫执导，胡歌主演的年代大剧，豆瓣 8.7 分，4K 全 30 集已存夸克。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/896d7c08fb33" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/896d7c08fb33</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/896d7c08fb33" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/896d7c08fb33">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/896d7c08fb33" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/896d7c08fb33">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="春色寄情人 2024 21集 都市">
@@ -457,7 +467,7 @@
             <div class="desc">李现、周雨彤主演的都市情感剧，4K 全 21 集已存夸克。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/8c18d83dde8e" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/8c18d83dde8e</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/8c18d83dde8e" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/8c18d83dde8e">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/8c18d83dde8e" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/8c18d83dde8e">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="庆余年第二季 2024 36集 豆瓣7.3 古装">
@@ -468,7 +478,7 @@
             <div class="desc">张若昀主演的古装权谋大剧续作，4K 全 36 集已存夸克。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/b0bc687b5aed" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/b0bc687b5aed</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/b0bc687b5aed" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/b0bc687b5aed">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/b0bc687b5aed" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/b0bc687b5aed">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="问苍茫 2024 32集 豆瓣8.0 革命 历史">
@@ -479,7 +489,7 @@
             <div class="desc">王仁君主演的革命历史大剧，青年毛泽东题材，豆瓣 8.0 分，1080p 全 32 集已存夸克。</div>
             <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/7dd4f120d487" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/7dd4f120d487</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/7dd4f120d487" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/7dd4f120d487">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/7dd4f120d487" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/7dd4f120d487">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="人世间 2022 58集 豆瓣8.1 年代">
@@ -490,7 +500,7 @@
             <div class="desc">雷佳音、辛柏青、宋佳主演的年代生活史诗，豆瓣 8.1 分，4K 全 58 集已存 UC。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://drive.uc.cn/s/91b8d6ffa4364?public=1" target="_blank" rel="noopener noreferrer">drive.uc.cn/s/91b8d6ffa4364</a>
-            <div class="actions"><a class="open-btn" href="https://drive.uc.cn/s/91b8d6ffa4364?public=1" target="_blank" rel="noopener noreferrer">UC下载</a><button class="copy-btn" type="button" data-copy="https://drive.uc.cn/s/91b8d6ffa4364?public=1">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://drive.uc.cn/s/91b8d6ffa4364?public=1" target="_blank" rel="noopener noreferrer">UC下载</a><button class="copy-btn" type="button" data-copy="https://drive.uc.cn/s/91b8d6ffa4364?public=1">复制链接</button><button class="dead-btn" type="button" data-disk="UC">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="山海情 2021 23集 豆瓣9.4 扶贫">
@@ -501,7 +511,7 @@
             <div class="desc">黄轩、热依扎主演的扶贫题材口碑神剧，豆瓣 9.4 分，全 23 集已存夸克。</div>
             <div class="badges"><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/50e3fb4325ee" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/50e3fb4325ee</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/50e3fb4325ee" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/50e3fb4325ee">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/50e3fb4325ee" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/50e3fb4325ee">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="三十而已 2020 43集 豆瓣7.9 都市">
@@ -512,7 +522,7 @@
             <div class="desc">江疏影、童瑶、毛晓彤主演的都市女性题材热剧，豆瓣 7.9 分，1080p 全 43 集已存夸克。</div>
             <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/907927745c7b" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/907927745c7b</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/907927745c7b" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/907927745c7b">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/907927745c7b" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/907927745c7b">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="大奉打更人 2025 40集 豆瓣7.4 古装">
@@ -523,7 +533,7 @@
             <div class="desc">王鹤棣、田曦薇主演的古装奇幻喜剧，豆瓣 7.4 分，臻彩全 40 集已存夸克。</div>
             <div class="badges"><span class="badge">臻彩</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/7b1319e2e55d" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/7b1319e2e55d</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/7b1319e2e55d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/7b1319e2e55d">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/7b1319e2e55d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/7b1319e2e55d">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="与凤行 2024 39集 豆瓣7.2 仙侠">
@@ -534,7 +544,7 @@
             <div class="desc">赵丽颖、林更新主演的仙侠大剧，豆瓣 7.2 分，4K 全 39 集已存夸克。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/82fef9e6b0b2" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/82fef9e6b0b2</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/82fef9e6b0b2" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/82fef9e6b0b2">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/82fef9e6b0b2" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/82fef9e6b0b2">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="玫瑰的故事 2024 38集 豆瓣7.1 都市">
@@ -545,7 +555,7 @@
             <div class="desc">刘亦菲主演的都市情感大剧，豆瓣 7.1 分，1080p 全 38 集已存夸克。</div>
             <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/9a12c2f89887" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/9a12c2f89887</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/9a12c2f89887" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/9a12c2f89887">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/9a12c2f89887" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/9a12c2f89887">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="墨雨云间 2024 40集 豆瓣6.9 古装">
@@ -556,7 +566,7 @@
             <div class="desc">吴谨言、王星越主演的古装复仇剧，豆瓣 6.9 分、热度高，4K 全 40 集已存夸克。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/d20b086e2f9b" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/d20b086e2f9b</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d20b086e2f9b" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d20b086e2f9b">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d20b086e2f9b" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d20b086e2f9b">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="莲花楼 2023 40集 豆瓣8.5 武侠">
@@ -567,7 +577,7 @@
             <div class="desc">成毅、曾舜晞主演的武侠探案大剧，豆瓣 8.5 分，4K 全 40 集已存夸克。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/063bc06b0f7d" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/063bc06b0f7d</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/063bc06b0f7d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/063bc06b0f7d">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/063bc06b0f7d" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/063bc06b0f7d">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="长相思 2023 第一季 39集 仙侠">
@@ -578,7 +588,7 @@
             <div class="desc">杨紫主演的古装仙侠大剧，第一季全 39 集已存夸克，分享内含第二季。</div>
             <div class="badges"><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/9c0a03d90edd" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/9c0a03d90edd</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/9c0a03d90edd" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/9c0a03d90edd">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/9c0a03d90edd" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/9c0a03d90edd">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="一念关山 2023 40集 豆瓣7.6 武侠">
@@ -589,7 +599,7 @@
             <div class="desc">刘诗诗、刘宇宁主演的古装武侠大剧，豆瓣 7.6 分，1080p 全 40 集已存夸克。</div>
             <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/2122d21320ff" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/2122d21320ff</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/2122d21320ff" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/2122d21320ff">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/2122d21320ff" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/2122d21320ff">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="drama" data-search="藏海传 2025 40集 豆瓣7.1 古装">
@@ -600,7 +610,7 @@
             <div class="desc">肖战、张婧仪主演的古装权谋复仇大剧，豆瓣 7.1 分，4K 全 40 集已存夸克。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/0a24ca37a0c3" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/0a24ca37a0c3</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/0a24ca37a0c3" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/0a24ca37a0c3">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/0a24ca37a0c3" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/0a24ca37a0c3">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
       </div>
@@ -616,7 +626,7 @@
             <div class="desc">贾玲自导自演，宅女乐莹为自己而活、减重逆袭的励志喜剧，2024 春节档票房冠军。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/e2b3547434e9</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/e2b3547434e9">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/e2b3547434e9" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/e2b3547434e9">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="抓娃娃 两个 4K 版本 喜剧">
@@ -627,7 +637,7 @@
             <div class="desc">沈腾马丽联手，富豪夫妇装穷养娃的爆笑喜剧，笑点密集，合家欢首选。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/437496260ea5</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/437496260ea5">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/437496260ea5" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/437496260ea5">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="疯狂动物城2 国 粤 英 三个 4K 版 动画 喜剧">
@@ -638,7 +648,7 @@
             <div class="desc">兔朱迪与狐尼克再破奇案，迪士尼动画续作，口碑票房双丰收，适合全家一起看。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/0740635d556f</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/0740635d556f">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/0740635d556f" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/0740635d556f">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="好东西 4K HDR DV 喜剧 剧情">
@@ -649,7 +659,7 @@
             <div class="desc">宋佳、钟楚曦主演的都市女性题材，讲母女、友情与自我成长，豆瓣 9.1 分高口碑。</div>
             <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/228a5cd154ab</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/228a5cd154ab">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/228a5cd154ab" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/228a5cd154ab">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="浪浪山小妖怪 4K WEB-DL 动画 喜剧">
@@ -660,7 +670,7 @@
             <div class="desc">山野小妖怪们组团去西天取经，一路状况百出笑料不断；上美影厂风的国产动画黑马，画风和梗都很有味道。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1">复制迅雷</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBi1XQJ_CyUfsT8imBIBkA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="八仙 4K HQ 60帧 动画 奇幻 喜剧">
@@ -671,7 +681,7 @@
             <div class="desc">八仙成团开道观，搞钱搞事业搞事情，笑料不断的奇幻冒险；豆瓣 8.2，国产动画喜剧黑马。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.xunlei.com/s/VP8JBm07eE_8bZxb9lC9JQ83A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8JBm07eE_8bZxb9lC9JQ83A1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBm07eE_8bZxb9lC9JQ83A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBm07eE_8bZxb9lC9JQ83A1">复制迅雷</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBm07eE_8bZxb9lC9JQ83A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBm07eE_8bZxb9lC9JQ83A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="哪吒2 哪吒之魔童闹海 4K 120fps 动画 奇幻">
@@ -682,7 +692,7 @@
             <div class="desc">哪吒与敖丙灵魂互换后共赴难关，天劫之下再战命运；国产动画票房天花板，视效与燃点拉满。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.xunlei.com/s/VP8JBoH03ezzW7mpx_HeNZVyA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8JBoH03ezzW7mpx_HeNZVyA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBoH03ezzW7mpx_HeNZVyA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBoH03ezzW7mpx_HeNZVyA1">复制迅雷</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBoH03ezzW7mpx_HeNZVyA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBoH03ezzW7mpx_HeNZVyA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="鬼灭之刃 无限城篇 1080p 动画 动作">
@@ -693,7 +703,7 @@
             <div class="desc">鬼灭剧场版，猗窝座再袭；全球票房 7.33 亿美元，2025 日本动画冠军。</div>
             <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.xunlei.com/s/VP8JFx1ITjVIqnGw1xVYVLCSA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8JFx1ITjVIqnGw1xVYVLCSA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JFx1ITjVIqnGw1xVYVLCSA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JFx1ITjVIqnGw1xVYVLCSA1">复制迅雷</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JFx1ITjVIqnGw1xVYVLCSA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JFx1ITjVIqnGw1xVYVLCSA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="唐探1900 电影 喜剧 悬疑">
@@ -702,7 +712,7 @@
             <div class="desc">唐仁、秦风穿越回 1900 年旧金山唐人街，唐探系列前传，喜剧加探案。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke3wRIVFcrFL20Zvi9BwtA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="飞驰人生2 电影 喜剧 赛车">
           <a class="cover c3" href="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1" target="_blank" rel="noopener noreferrer" aria-label="打开飞驰人生2的迅雷链接"><img src="posters/feichirensheng2.jpg" alt="飞驰人生2海报" loading="lazy"><span class="cat">电影</span><span class="big">飞驰人生2</span><span class="hint">迅雷下载 ↗</span></a>
@@ -710,7 +720,7 @@
             <div class="desc">沈腾回归赛场，昔日车王带队再战巴音布鲁克，热血又搞笑的赛车喜剧。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Khffu9ZGssZxAQI1hp7ruA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="四渡 电影 战争">
           <a class="cover c15" href="https://pan.xunlei.com/s/VP8KgkBXE8MJtfn2FqsbU0RDA1" target="_blank" rel="noopener noreferrer" aria-label="打开四渡的迅雷链接"><img src="posters/sidu.jpg" alt="四渡海报" loading="lazy"><span class="cat">电影</span><span class="big">四渡</span><span class="hint">迅雷下载 ↗</span></a>
@@ -718,7 +728,7 @@
             <div class="desc">战争题材影片，红军四渡赤水的热血征程。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KgkBXE8MJtfn2FqsbU0RDA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KgkBXE8MJtfn2FqsbU0RDA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KgkBXE8MJtfn2FqsbU0RDA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KgkBXE8MJtfn2FqsbU0RDA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KgkBXE8MJtfn2FqsbU0RDA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KgkBXE8MJtfn2FqsbU0RDA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="去你的岛 电影 青春">
           <a class="cover c16" href="https://pan.xunlei.com/s/VP8Kf2xGVZHXKssiMflrBiamA1" target="_blank" rel="noopener noreferrer" aria-label="打开去你的岛的迅雷链接"><img src="posters/qunidedao.jpg" alt="去你的岛海报" loading="lazy"><span class="cat">电影</span><span class="big">去你的岛</span><span class="hint">迅雷下载 ↗</span></a>
@@ -726,7 +736,7 @@
             <div class="desc">青春治愈题材的热门国产片。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kf2xGVZHXKssiMflrBiamA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kf2xGVZHXKssiMflrBiamA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kf2xGVZHXKssiMflrBiamA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kf2xGVZHXKssiMflrBiamA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kf2xGVZHXKssiMflrBiamA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kf2xGVZHXKssiMflrBiamA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="飞驰人生3 电影 沈腾 赛车">
           <a class="cover c1" href="https://pan.xunlei.com/s/VP8KezU_0DjkpRcAVNA5eG5hA1" target="_blank" rel="noopener noreferrer" aria-label="打开飞驰人生3的迅雷链接"><img src="posters/feichirensheng3.jpg" alt="飞驰人生3海报" loading="lazy"><span class="cat">电影</span><span class="big">飞驰人生3</span><span class="hint">迅雷下载 ↗</span></a>
@@ -734,7 +744,7 @@
             <div class="desc">沈腾主演的赛车喜剧续作，巴音布鲁克再战，热血又搞笑。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KezU_0DjkpRcAVNA5eG5hA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KezU_0DjkpRcAVNA5eG5hA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KezU_0DjkpRcAVNA5eG5hA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KezU_0DjkpRcAVNA5eG5hA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KezU_0DjkpRcAVNA5eG5hA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KezU_0DjkpRcAVNA5eG5hA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="731生化启示录 电影 历史">
           <a class="cover c2" href="https://pan.xunlei.com/s/VP8KevWd9-0a24W6PEleL8jVA1" target="_blank" rel="noopener noreferrer" aria-label="打开731：生化启示录的迅雷链接"><img src="posters/731shenghuaqishilu.jpg" alt="731：生化启示录海报" loading="lazy"><span class="cat">电影</span><span class="big">731：生化启示录</span><span class="hint">迅雷下载 ↗</span></a>
@@ -742,7 +752,7 @@
             <div class="desc">揭露侵华日军 731 部队罪行的历史题材影片。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KevWd9-0a24W6PEleL8jVA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KevWd9-0a24W6PEleL8jVA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KevWd9-0a24W6PEleL8jVA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KevWd9-0a24W6PEleL8jVA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KevWd9-0a24W6PEleL8jVA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KevWd9-0a24W6PEleL8jVA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="南京照相馆 电影 历史">
           <a class="cover c3" href="https://pan.xunlei.com/s/VP8Keq70gOWcYQ0z1uBplG3jA1" target="_blank" rel="noopener noreferrer" aria-label="打开南京照相馆的迅雷链接"><img src="posters/nanjingzhaoxiangguan.jpg" alt="南京照相馆海报" loading="lazy"><span class="cat">电影</span><span class="big">南京照相馆</span><span class="hint">迅雷下载 ↗</span></a>
@@ -750,7 +760,7 @@
             <div class="desc">南京大屠杀背景下的照相馆故事，历史题材热门片。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Keq70gOWcYQ0z1uBplG3jA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Keq70gOWcYQ0z1uBplG3jA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Keq70gOWcYQ0z1uBplG3jA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Keq70gOWcYQ0z1uBplG3jA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Keq70gOWcYQ0z1uBplG3jA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Keq70gOWcYQ0z1uBplG3jA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="捕风追影 电影 成龙 动作">
           <a class="cover c4" href="https://pan.xunlei.com/s/VP8KeldBRyWZIliecZRB4YBYA1" target="_blank" rel="noopener noreferrer" aria-label="打开捕风追影的迅雷链接"><img src="posters/bufengzhuiying.jpg" alt="捕风追影海报" loading="lazy"><span class="cat">电影</span><span class="big">捕风追影</span><span class="hint">迅雷下载 ↗</span></a>
@@ -758,7 +768,7 @@
             <div class="desc">成龙主演的动作犯罪片，追捕与反追捕的硬核对决。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KeldBRyWZIliecZRB4YBYA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KeldBRyWZIliecZRB4YBYA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeldBRyWZIliecZRB4YBYA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeldBRyWZIliecZRB4YBYA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeldBRyWZIliecZRB4YBYA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeldBRyWZIliecZRB4YBYA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="编个丈夫 柳条人 电影 喜剧">
           <a class="cover c5" href="https://pan.xunlei.com/s/VP8KefF9N11HI99GkEBGzgAdA1" target="_blank" rel="noopener noreferrer" aria-label="打开编个丈夫（柳条人）的迅雷链接"><img src="posters/biangezhangfu.jpg" alt="编个丈夫（柳条人）海报" loading="lazy"><span class="cat">电影</span><span class="big">编个丈夫（柳条人）</span><span class="hint">迅雷下载 ↗</span></a>
@@ -766,7 +776,7 @@
             <div class="desc">奇幻喜剧题材的热门国产片。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KefF9N11HI99GkEBGzgAdA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KefF9N11HI99GkEBGzgAdA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KefF9N11HI99GkEBGzgAdA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KefF9N11HI99GkEBGzgAdA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KefF9N11HI99GkEBGzgAdA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KefF9N11HI99GkEBGzgAdA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="名侦探柯南 高速公路的堕天使 电影 剧场版 动画 悬疑">
           <a class="cover c6" href="https://pan.xunlei.com/s/VP8Ke_u18Yt6i17nnk1NvMc0A1" target="_blank" rel="noopener noreferrer" aria-label="打开名侦探柯南：高速公路的堕天使的迅雷链接"><img src="posters/mingzhentankenangaosugongludeduotianshi.jpg" alt="名侦探柯南：高速公路的堕天使海报" loading="lazy"><span class="cat">电影</span><span class="big">名侦探柯南：高速公路的堕天使</span><span class="hint">迅雷下载 ↗</span></a>
@@ -774,7 +784,7 @@
             <div class="desc">柯南剧场版，高速公路上的极速推理与对决。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Ke_u18Yt6i17nnk1NvMc0A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Ke_u18Yt6i17nnk1NvMc0A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke_u18Yt6i17nnk1NvMc0A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke_u18Yt6i17nnk1NvMc0A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke_u18Yt6i17nnk1NvMc0A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke_u18Yt6i17nnk1NvMc0A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="荒野丛林 电影 冒险">
           <a class="cover c7" href="https://pan.xunlei.com/s/VP8KeWa8n-jCH4gcEVvJj_Z9A1" target="_blank" rel="noopener noreferrer" aria-label="打开荒野丛林的迅雷链接"><img src="posters/huangyeconglin.jpg" alt="荒野丛林海报" loading="lazy"><span class="cat">电影</span><span class="big">荒野丛林</span><span class="hint">迅雷下载 ↗</span></a>
@@ -782,7 +792,7 @@
             <div class="desc">丛林冒险题材影片，荒野求生的惊险之旅。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KeWa8n-jCH4gcEVvJj_Z9A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KeWa8n-jCH4gcEVvJj_Z9A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeWa8n-jCH4gcEVvJj_Z9A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeWa8n-jCH4gcEVvJj_Z9A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeWa8n-jCH4gcEVvJj_Z9A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeWa8n-jCH4gcEVvJj_Z9A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="丢失的圣诞礼物 电影 圣诞">
           <a class="cover c8" href="https://pan.xunlei.com/s/VP8KeR5EIVFcrFL20Zvi9cB_A1" target="_blank" rel="noopener noreferrer" aria-label="打开丢失的圣诞礼物的迅雷链接"><img src="posters/diushideshengdanliwu.jpg" alt="丢失的圣诞礼物海报" loading="lazy"><span class="cat">电影</span><span class="big">丢失的圣诞礼物</span><span class="hint">迅雷下载 ↗</span></a>
@@ -790,7 +800,7 @@
             <div class="desc">温情治愈的圣诞题材影片，适合节日合家欢。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KeR5EIVFcrFL20Zvi9cB_A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KeR5EIVFcrFL20Zvi9cB_A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeR5EIVFcrFL20Zvi9cB_A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeR5EIVFcrFL20Zvi9cB_A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeR5EIVFcrFL20Zvi9cB_A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeR5EIVFcrFL20Zvi9cB_A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="卡西莫多 巴黎灵魂 电影 动画 奇幻">
           <a class="cover c9" href="https://pan.xunlei.com/s/VP8KeM7Ai726pUtzb5BeHauJA1" target="_blank" rel="noopener noreferrer" aria-label="打开卡西莫多：巴黎灵魂的迅雷链接"><img src="posters/kaximoduobalilinghun.jpg" alt="卡西莫多：巴黎灵魂海报" loading="lazy"><span class="cat">电影</span><span class="big">卡西莫多：巴黎灵魂</span><span class="hint">迅雷下载 ↗</span></a>
@@ -798,7 +808,7 @@
             <div class="desc">巴黎圣母院题材影片，卡西莫多的动人故事。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KeM7Ai726pUtzb5BeHauJA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KeM7Ai726pUtzb5BeHauJA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeM7Ai726pUtzb5BeHauJA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeM7Ai726pUtzb5BeHauJA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeM7Ai726pUtzb5BeHauJA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeM7Ai726pUtzb5BeHauJA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="重返心动圣诞 电影 爱情 圣诞">
           <a class="cover c10" href="https://pan.xunlei.com/s/VP8KeHNUX_6e3zV1CqLCkFTPA1" target="_blank" rel="noopener noreferrer" aria-label="打开重返心动圣诞的迅雷链接"><img src="posters/zhongfanxindongshengdan.jpg" alt="重返心动圣诞海报" loading="lazy"><span class="cat">电影</span><span class="big">重返心动圣诞</span><span class="hint">迅雷下载 ↗</span></a>
@@ -806,7 +816,7 @@
             <div class="desc">浪漫爱情题材影片，圣诞氛围拉满的爱情故事。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KeHNUX_6e3zV1CqLCkFTPA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KeHNUX_6e3zV1CqLCkFTPA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeHNUX_6e3zV1CqLCkFTPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeHNUX_6e3zV1CqLCkFTPA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeHNUX_6e3zV1CqLCkFTPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeHNUX_6e3zV1CqLCkFTPA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="命中罪爱 电影 犯罪">
           <a class="cover c12" href="https://pan.xunlei.com/s/VP8Ke8hh7XAOzBnPA2O8_ubUA1" target="_blank" rel="noopener noreferrer" aria-label="打开命中罪爱的迅雷链接"><img src="posters/mingzhongzuiai.jpg" alt="命中罪爱海报" loading="lazy"><span class="cat">电影</span><span class="big">命中罪爱</span><span class="hint">迅雷下载 ↗</span></a>
@@ -814,7 +824,7 @@
             <div class="desc">犯罪爱情题材影片，命运交织的罪与爱。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Ke8hh7XAOzBnPA2O8_ubUA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Ke8hh7XAOzBnPA2O8_ubUA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke8hh7XAOzBnPA2O8_ubUA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke8hh7XAOzBnPA2O8_ubUA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke8hh7XAOzBnPA2O8_ubUA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke8hh7XAOzBnPA2O8_ubUA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="阿凡达火与烬 电影 科幻">
           <a class="cover c13" href="https://pan.xunlei.com/s/VP8KgDw91zbewThtA72cyOd9A1" target="_blank" rel="noopener noreferrer" aria-label="打开阿凡达：火与烬的迅雷链接"><img src="posters/afandahuoyujin.jpg" alt="阿凡达：火与烬海报" loading="lazy"><span class="cat">电影</span><span class="big">阿凡达：火与烬</span><span class="hint">迅雷下载 ↗</span></a>
@@ -822,7 +832,7 @@
             <div class="desc">阿凡达系列第三部，潘多拉星球再燃战火，卡梅隆科幻巨制。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KgDw91zbewThtA72cyOd9A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KgDw91zbewThtA72cyOd9A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KgDw91zbewThtA72cyOd9A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KgDw91zbewThtA72cyOd9A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KgDw91zbewThtA72cyOd9A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KgDw91zbewThtA72cyOd9A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="爸爸 电影 剧情">
           <a class="cover c14" href="https://pan.xunlei.com/s/VP8Ke-PqH2bp5EDQe-wMjUNiA1" target="_blank" rel="noopener noreferrer" aria-label="打开爸爸的迅雷链接"><img src="posters/baba.jpg" alt="爸爸海报" loading="lazy"><span class="cat">电影</span><span class="big">爸爸</span><span class="hint">迅雷下载 ↗</span></a>
@@ -830,7 +840,7 @@
             <div class="desc">家庭题材剧情片，口碑不俗的热门影片。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Ke-PqH2bp5EDQe-wMjUNiA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Ke-PqH2bp5EDQe-wMjUNiA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke-PqH2bp5EDQe-wMjUNiA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke-PqH2bp5EDQe-wMjUNiA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Ke-PqH2bp5EDQe-wMjUNiA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Ke-PqH2bp5EDQe-wMjUNiA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="F1狂飙飞车 电影 赛车">
           <a class="cover c15" href="https://pan.xunlei.com/s/VP8Kdwi39-0a24W6PEleK29iA1" target="_blank" rel="noopener noreferrer" aria-label="打开F1：狂飙飞车的迅雷链接"><img src="posters/f1kuangbiaofeiche.jpg" alt="F1：狂飙飞车海报" loading="lazy"><span class="cat">电影</span><span class="big">F1：狂飙飞车</span><span class="hint">迅雷下载 ↗</span></a>
@@ -838,7 +848,7 @@
             <div class="desc">布拉德·皮特主演的 F1 赛车大片，极速与热血拉满。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kdwi39-0a24W6PEleK29iA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kdwi39-0a24W6PEleK29iA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kdwi39-0a24W6PEleK29iA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kdwi39-0a24W6PEleK29iA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kdwi39-0a24W6PEleK29iA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kdwi39-0a24W6PEleK29iA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="寻秦记 电影 古天乐 穿越">
           <a class="cover c16" href="https://pan.xunlei.com/s/VP8KfUGVAeL3lYL-dnOISAevA1" target="_blank" rel="noopener noreferrer" aria-label="打开寻秦记的迅雷链接"><img src="posters/xunqinji.jpg" alt="寻秦记海报" loading="lazy"><span class="cat">电影</span><span class="big">寻秦记</span><span class="hint">迅雷下载 ↗</span></a>
@@ -846,7 +856,7 @@
             <div class="desc">古天乐主演，穿越回秦朝的经典港剧电影版，情怀拉满。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KfUGVAeL3lYL-dnOISAevA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KfUGVAeL3lYL-dnOISAevA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KfUGVAeL3lYL-dnOISAevA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KfUGVAeL3lYL-dnOISAevA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KfUGVAeL3lYL-dnOISAevA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KfUGVAeL3lYL-dnOISAevA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="你行你上 电影 喜剧">
           <a class="cover c1" href="https://pan.xunlei.com/s/VP8Kdr5mxtGSPXkn6oSSgiUbA1" target="_blank" rel="noopener noreferrer" aria-label="打开你行！你上！的迅雷链接"><img src="posters/nixingnishang.jpg" alt="你行！你上！海报" loading="lazy"><span class="cat">电影</span><span class="big">你行！你上！</span><span class="hint">迅雷下载 ↗</span></a>
@@ -854,7 +864,7 @@
             <div class="desc">笑点密集的国产喜剧片。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kdr5mxtGSPXkn6oSSgiUbA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kdr5mxtGSPXkn6oSSgiUbA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kdr5mxtGSPXkn6oSSgiUbA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kdr5mxtGSPXkn6oSSgiUbA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kdr5mxtGSPXkn6oSSgiUbA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kdr5mxtGSPXkn6oSSgiUbA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="惊蛰无声 电影 谍战">
           <a class="cover c2" href="https://pan.xunlei.com/s/VP8Kdlvw8_SapuRiZcC-tAKVA1" target="_blank" rel="noopener noreferrer" aria-label="打开惊蛰无声的迅雷链接"><img src="posters/jingzhewusheng.jpg" alt="惊蛰无声海报" loading="lazy"><span class="cat">电影</span><span class="big">惊蛰无声</span><span class="hint">迅雷下载 ↗</span></a>
@@ -862,7 +872,7 @@
             <div class="desc">谍战悬疑题材，暗流涌动的无声较量。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kdlvw8_SapuRiZcC-tAKVA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kdlvw8_SapuRiZcC-tAKVA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kdlvw8_SapuRiZcC-tAKVA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kdlvw8_SapuRiZcC-tAKVA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kdlvw8_SapuRiZcC-tAKVA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kdlvw8_SapuRiZcC-tAKVA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="误杀瞒天记3 电影 悬疑">
           <a class="cover c3" href="https://pan.xunlei.com/s/VP8KdiEFNYWsLoEKC1ShGqCIA1" target="_blank" rel="noopener noreferrer" aria-label="打开误杀瞒天记3的迅雷链接"><img src="posters/wushamantianji3.jpg" alt="误杀瞒天记3海报" loading="lazy"><span class="cat">电影</span><span class="big">误杀瞒天记3</span><span class="hint">迅雷下载 ↗</span></a>
@@ -870,7 +880,7 @@
             <div class="desc">误杀系列第三部，阿米尔·汗主演的印度悬疑神作续篇。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KdiEFNYWsLoEKC1ShGqCIA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KdiEFNYWsLoEKC1ShGqCIA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdiEFNYWsLoEKC1ShGqCIA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdiEFNYWsLoEKC1ShGqCIA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdiEFNYWsLoEKC1ShGqCIA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdiEFNYWsLoEKC1ShGqCIA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="恶魔之口 电影 惊悚">
           <a class="cover c4" href="https://pan.xunlei.com/s/VP8KddEAAfmBko46efwdk-Z8A1" target="_blank" rel="noopener noreferrer" aria-label="打开恶魔之口的迅雷链接"><img src="posters/emozhikou.jpg" alt="恶魔之口海报" loading="lazy"><span class="cat">电影</span><span class="big">恶魔之口</span><span class="hint">迅雷下载 ↗</span></a>
@@ -878,7 +888,7 @@
             <div class="desc">惊悚悬疑题材，真相与谎言交织。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KddEAAfmBko46efwdk-Z8A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KddEAAfmBko46efwdk-Z8A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KddEAAfmBko46efwdk-Z8A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KddEAAfmBko46efwdk-Z8A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KddEAAfmBko46efwdk-Z8A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KddEAAfmBko46efwdk-Z8A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="误杀3 电影 肖央 悬疑">
           <a class="cover c5" href="https://pan.xunlei.com/s/VP8Kd_O9qlnw78PmAsY3mtPsA1" target="_blank" rel="noopener noreferrer" aria-label="打开误杀3的迅雷链接"><img src="posters/wusha3.jpg" alt="误杀3海报" loading="lazy"><span class="cat">电影</span><span class="big">误杀3</span><span class="hint">迅雷下载 ↗</span></a>
@@ -886,7 +896,7 @@
             <div class="desc">肖央主演的误杀系列第三部，悬疑反转再升级。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kd_O9qlnw78PmAsY3mtPsA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kd_O9qlnw78PmAsY3mtPsA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kd_O9qlnw78PmAsY3mtPsA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kd_O9qlnw78PmAsY3mtPsA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kd_O9qlnw78PmAsY3mtPsA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kd_O9qlnw78PmAsY3mtPsA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="new" data-search="风林火山 电影 犯罪">
           <a class="cover c6" href="https://pan.xunlei.com/s/VP8KdU9gv9BZvv3q8uJYJXjkA1" target="_blank" rel="noopener noreferrer" aria-label="打开风林火山的迅雷链接"><img src="posters/fenglinhuoshan.jpg" alt="风林火山海报" loading="lazy"><span class="cat">电影</span><span class="big">风林火山</span><span class="hint">迅雷下载 ↗</span></a>
@@ -894,7 +904,7 @@
             <div class="desc">金城武、梁家辉主演的犯罪动作大片。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KdU9gv9BZvv3q8uJYJXjkA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KdU9gv9BZvv3q8uJYJXjkA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdU9gv9BZvv3q8uJYJXjkA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdU9gv9BZvv3q8uJYJXjkA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdU9gv9BZvv3q8uJYJXjkA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdU9gv9BZvv3q8uJYJXjkA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
       </div>
     </section>
@@ -910,7 +920,7 @@
             <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/d2ed105d5c64</a>
             <a class="url" href="https://pan.xunlei.com/s/VP8KdQKTOIcNGlul5sI6yREmA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KdQKTOIcNGlul5sI6yREmA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d2ed105d5c64">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/d2ed105d5c64" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/d2ed105d5c64">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
             <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdQKTOIcNGlul5sI6yREmA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdQKTOIcNGlul5sI6yREmA1">复制迅雷</button></div>
           </div>
         </article>
@@ -922,7 +932,7 @@
             <div class="desc">商周大战、神仙下凡，乌尔善打造的东方神话史诗，视效与质感拉满。</div>
             <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/102cf446fe83</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/102cf446fe83">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/102cf446fe83" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/102cf446fe83">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="长安三万里 4K HDR 120fps 动画 历史">
@@ -933,7 +943,7 @@
             <div class="desc">李白、高适、杜甫等诗人的大唐往事，追光动画出品，国风动画天花板。</div>
             <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/96cf7df18a80</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/96cf7df18a80">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/96cf7df18a80" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/96cf7df18a80">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="银河护卫队3 4K HDR 字幕 科幻">
@@ -944,7 +954,7 @@
             <div class="desc">星爵率队告别之作，漫威最有温度的合家欢，笑泪齐飞，豆瓣 8.5 分。</div>
             <div class="badges"><span class="badge">4K HDR</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/10d5c59f61be</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/10d5c59f61be">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/10d5c59f61be" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/10d5c59f61be">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="消失的她 4K 版 悬疑">
@@ -955,7 +965,7 @@
             <div class="desc">妻子蜜月失踪，丈夫寻妻反被算计，朱一龙主演的悬疑反转大片，2023 票房黑马。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/3740912d1a8e</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/3740912d1a8e">复制链接</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/3740912d1a8e" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/3740912d1a8e">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="灌篮高手 4K 蓝光 DoVi 动画 运动">
@@ -966,7 +976,7 @@
             <div class="desc">湘北 vs 山王，全国大赛最终战，樱木与流川枫的热血对决；情怀拉满的运动番剧场版。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1">复制迅雷</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JBdpxXJE_I0BFzNQjvznoA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="孤注一掷 电影 犯罪">
@@ -975,7 +985,7 @@
             <div class="desc">揭露境外诈骗工厂的犯罪题材，张艺兴、金晨主演，2023 现象级票房。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KhcsWzCoXq6o9OZ9UL943A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="蜘蛛侠 纵横宇宙 电影 动画 科幻">
           <a class="cover c8" href="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1" target="_blank" rel="noopener noreferrer" aria-label="打开蜘蛛侠：纵横宇宙的迅雷链接"><img src="posters/zhizhuxia.jpg" alt="蜘蛛侠：纵横宇宙海报" loading="lazy"><span class="cat">电影</span><span class="big">蜘蛛侠：纵横宇宙</span><span class="hint">迅雷下载 ↗</span></a>
@@ -983,7 +993,7 @@
             <div class="desc">迈尔斯穿越多元宇宙，奥斯卡最佳动画长片，画风炸裂、口碑封神。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Khi4FXOubpb1YHfQBs4KkA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="流浪地球 电影 科幻">
           <a class="cover c7" href="https://pan.xunlei.com/s/VP8KdMKYIVFcrFL20Zvi8SHYA1" target="_blank" rel="noopener noreferrer" aria-label="打开流浪地球的迅雷链接"><img src="posters/liulangdiqiu.jpg" alt="流浪地球海报" loading="lazy"><span class="cat">电影</span><span class="big">流浪地球</span><span class="hint">迅雷下载 ↗</span></a>
@@ -991,7 +1001,7 @@
             <div class="desc">中国科幻里程碑第一部，带着地球流浪太空，豆瓣 7.9 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KdMKYIVFcrFL20Zvi8SHYA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KdMKYIVFcrFL20Zvi8SHYA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdMKYIVFcrFL20Zvi8SHYA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdMKYIVFcrFL20Zvi8SHYA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdMKYIVFcrFL20Zvi8SHYA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdMKYIVFcrFL20Zvi8SHYA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="年会不能停 电影 喜剧 职场">
           <a class="cover c8" href="https://pan.xunlei.com/s/VP8KdIGeuU6eUccL_YivG-VKA1" target="_blank" rel="noopener noreferrer" aria-label="打开年会不能停！的迅雷链接"><img src="posters/nianhuibunengting.jpg" alt="年会不能停！海报" loading="lazy"><span class="cat">电影</span><span class="big">年会不能停！</span><span class="hint">迅雷下载 ↗</span></a>
@@ -999,7 +1009,7 @@
             <div class="desc">大鹏、白客主演的职场喜剧，2023 年末票房黑马，笑中带泪。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KdIGeuU6eUccL_YivG-VKA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KdIGeuU6eUccL_YivG-VKA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdIGeuU6eUccL_YivG-VKA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdIGeuU6eUccL_YivG-VKA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdIGeuU6eUccL_YivG-VKA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdIGeuU6eUccL_YivG-VKA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="八佰 电影 抗战">
           <a class="cover c9" href="https://pan.xunlei.com/s/VP8KdDxsVZHXKssiMflr9lQhA1" target="_blank" rel="noopener noreferrer" aria-label="打开八佰的迅雷链接"><img src="posters/babai.jpg" alt="八佰海报" loading="lazy"><span class="cat">电影</span><span class="big">八佰</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1007,7 +1017,7 @@
             <div class="desc">管虎执导的抗战史诗，四行仓库保卫战，豆瓣 7.6 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KdDxsVZHXKssiMflr9lQhA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KdDxsVZHXKssiMflr9lQhA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdDxsVZHXKssiMflr9lQhA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdDxsVZHXKssiMflr9lQhA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdDxsVZHXKssiMflr9lQhA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdDxsVZHXKssiMflr9lQhA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="夺冠 电影 励志 排球">
           <a class="cover c10" href="https://pan.xunlei.com/s/VP8KdAQDgU_uCeLSfQ_aGdxPA1" target="_blank" rel="noopener noreferrer" aria-label="打开夺冠的迅雷链接"><img src="posters/duoguan.jpg" alt="夺冠海报" loading="lazy"><span class="cat">电影</span><span class="big">夺冠</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1015,7 +1025,7 @@
             <div class="desc">陈可辛执导的中国女排故事，巩俐主演，热血励志。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KdAQDgU_uCeLSfQ_aGdxPA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KdAQDgU_uCeLSfQ_aGdxPA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdAQDgU_uCeLSfQ_aGdxPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdAQDgU_uCeLSfQ_aGdxPA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KdAQDgU_uCeLSfQ_aGdxPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KdAQDgU_uCeLSfQ_aGdxPA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="我和我的家乡 电影 喜剧">
           <a class="cover c11" href="https://pan.xunlei.com/s/VP8Kd4NNpRrSA7e4x5r_sediA1" target="_blank" rel="noopener noreferrer" aria-label="打开我和我的家乡的迅雷链接"><img src="posters/wohewodejiaxiang.jpg" alt="我和我的家乡海报" loading="lazy"><span class="cat">电影</span><span class="big">我和我的家乡</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1023,7 +1033,7 @@
             <div class="desc">国庆档合家欢喜剧，五个家乡故事，笑泪齐飞。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kd4NNpRrSA7e4x5r_sediA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kd4NNpRrSA7e4x5r_sediA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kd4NNpRrSA7e4x5r_sediA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kd4NNpRrSA7e4x5r_sediA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kd4NNpRrSA7e4x5r_sediA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kd4NNpRrSA7e4x5r_sediA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="奇异博士 电影 漫威">
           <a class="cover c12" href="https://pan.xunlei.com/s/VP8Kd01IAfmBko46efwdjTVjA1" target="_blank" rel="noopener noreferrer" aria-label="打开奇异博士的迅雷链接"><img src="posters/qiyiboshi.jpg" alt="奇异博士海报" loading="lazy"><span class="cat">电影</span><span class="big">奇异博士</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1031,7 +1041,7 @@
             <div class="desc">漫威奇异博士首部曲，漫威魔法宇宙开篇（实际为 1080p 版）。</div>
           <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kd01IAfmBko46efwdjTVjA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kd01IAfmBko46efwdjTVjA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kd01IAfmBko46efwdjTVjA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kd01IAfmBko46efwdjTVjA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kd01IAfmBko46efwdjTVjA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kd01IAfmBko46efwdjTVjA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="邪不压正 电影 姜文 动作 剧情">
           <a class="cover c13" href="https://pan.xunlei.com/s/VP8KcwVmMVhazsYKUGrM0DABA1" target="_blank" rel="noopener noreferrer" aria-label="打开邪不压正的迅雷链接"><img src="posters/xiebuyazheng.jpg" alt="邪不压正海报" loading="lazy"><span class="cat">电影</span><span class="big">邪不压正</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1039,7 +1049,7 @@
             <div class="desc">姜文执导的民国动作片，彭于晏主演，荷尔蒙拉满（实际为 1080p 版）。</div>
           <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcwVmMVhazsYKUGrM0DABA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcwVmMVhazsYKUGrM0DABA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcwVmMVhazsYKUGrM0DABA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcwVmMVhazsYKUGrM0DABA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcwVmMVhazsYKUGrM0DABA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcwVmMVhazsYKUGrM0DABA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="红海行动 电影 军事">
           <a class="cover c14" href="https://pan.xunlei.com/s/VP8KcsqFHZspHHNzwGOOwf1yA1" target="_blank" rel="noopener noreferrer" aria-label="打开红海行动的迅雷链接"><img src="posters/honghaixingdong.jpg" alt="红海行动海报" loading="lazy"><span class="cat">电影</span><span class="big">红海行动</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1047,7 +1057,7 @@
             <div class="desc">林超贤执导的军事动作大片，也门撤侨真实改编，豆瓣 8.3 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcsqFHZspHHNzwGOOwf1yA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcsqFHZspHHNzwGOOwf1yA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcsqFHZspHHNzwGOOwf1yA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcsqFHZspHHNzwGOOwf1yA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcsqFHZspHHNzwGOOwf1yA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcsqFHZspHHNzwGOOwf1yA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="大象席地而坐 电影 文艺">
           <a class="cover c15" href="https://pan.xunlei.com/s/VP8KcpZXmpfhzT7EhbIoK4LPA1" target="_blank" rel="noopener noreferrer" aria-label="打开大象席地而坐的迅雷链接"><img src="posters/daxiangxidierzuo.jpg" alt="大象席地而坐海报" loading="lazy"><span class="cat">电影</span><span class="big">大象席地而坐</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1055,7 +1065,7 @@
             <div class="desc">胡波遗作，豆瓣 8.8 分的文艺片神作，四个小时的绝望与希望。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcpZXmpfhzT7EhbIoK4LPA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcpZXmpfhzT7EhbIoK4LPA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcpZXmpfhzT7EhbIoK4LPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcpZXmpfhzT7EhbIoK4LPA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcpZXmpfhzT7EhbIoK4LPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcpZXmpfhzT7EhbIoK4LPA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="海蒂和爷爷 电影 治愈">
           <a class="cover c5" href="https://pan.xunlei.com/s/VP8KcVC7xtGSPXkn6oSSfIsEA1" target="_blank" rel="noopener noreferrer" aria-label="打开海蒂和爷爷的迅雷链接"><img src="posters/haidiheyeye.jpg" alt="海蒂和爷爷海报" loading="lazy"><span class="cat">电影</span><span class="big">海蒂和爷爷</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1063,7 +1073,7 @@
             <div class="desc">豆瓣 9.1 分的治愈佳片，阿尔卑斯山上的祖孙情。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcVC7xtGSPXkn6oSSfIsEA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcVC7xtGSPXkn6oSSfIsEA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcVC7xtGSPXkn6oSSfIsEA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcVC7xtGSPXkn6oSSfIsEA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcVC7xtGSPXkn6oSSfIsEA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcVC7xtGSPXkn6oSSfIsEA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="道士下山 电影 陈凯歌 武侠 奇幻">
           <a class="cover c6" href="https://pan.xunlei.com/s/VP8KcRKVL2gcMnqzkk5pTGbqA1" target="_blank" rel="noopener noreferrer" aria-label="打开道士下山的迅雷链接"><img src="posters/daoshixiashan.jpg" alt="道士下山海报" loading="lazy"><span class="cat">电影</span><span class="big">道士下山</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1071,7 +1081,7 @@
             <div class="desc">陈凯歌执导的民国奇幻片，王宝强、郭富城主演。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcRKVL2gcMnqzkk5pTGbqA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcRKVL2gcMnqzkk5pTGbqA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcRKVL2gcMnqzkk5pTGbqA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcRKVL2gcMnqzkk5pTGbqA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcRKVL2gcMnqzkk5pTGbqA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcRKVL2gcMnqzkk5pTGbqA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="寒战2 电影 警匪">
           <a class="cover c13" href="https://pan.xunlei.com/s/VP8Kc4qjUuolYnNvFDO0pqAUA1" target="_blank" rel="noopener noreferrer" aria-label="打开寒战2的迅雷链接"><img src="posters/hanzhan2.jpg" alt="寒战2海报" loading="lazy"><span class="cat">电影</span><span class="big">寒战2</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1079,7 +1089,7 @@
             <div class="desc">郭富城、梁家辉主演的警匪大片，香港警队权力博弈续篇。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kc4qjUuolYnNvFDO0pqAUA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kc4qjUuolYnNvFDO0pqAUA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc4qjUuolYnNvFDO0pqAUA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc4qjUuolYnNvFDO0pqAUA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc4qjUuolYnNvFDO0pqAUA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc4qjUuolYnNvFDO0pqAUA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="mid" data-search="烈日灼心 电影 犯罪">
           <a class="cover c14" href="https://pan.xunlei.com/s/VP8Kc2QI-VcimapwyRGhnOOPA1" target="_blank" rel="noopener noreferrer" aria-label="打开烈日灼心的迅雷链接"><img src="posters/lierizhuoxin.jpg" alt="烈日灼心海报" loading="lazy"><span class="cat">电影</span><span class="big">烈日灼心</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1087,7 +1097,7 @@
             <div class="desc">曹保平执导的犯罪片，邓超、段奕宏主演，豆瓣 8.8 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kc2QI-VcimapwyRGhnOOPA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kc2QI-VcimapwyRGhnOOPA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc2QI-VcimapwyRGhnOOPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc2QI-VcimapwyRGhnOOPA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc2QI-VcimapwyRGhnOOPA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc2QI-VcimapwyRGhnOOPA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
       </div>
     </section>
@@ -1102,7 +1112,7 @@
             <div class="desc">经典格斗游戏改编真人电影，隆、肯等格斗家集结对决，热血格斗大片。</div>
             <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
             <a class="url" href="https://pan.xunlei.com/s/VP8JG-Mpb4BoJvc6ZsP40VmCA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8JG-Mpb4BoJvc6ZsP40VmCA1</a>
-            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JG-Mpb4BoJvc6ZsP40VmCA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JG-Mpb4BoJvc6ZsP40VmCA1">复制迅雷</button></div>
+            <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8JG-Mpb4BoJvc6ZsP40VmCA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8JG-Mpb4BoJvc6ZsP40VmCA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div>
           </div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="邻里谜案 电影 悬疑">
@@ -1111,7 +1121,7 @@
             <div class="desc">悬疑题材影片，邻里之间的谜案层层反转。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KeDSk7XAOzBnPA2O8_yZgA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KeDSk7XAOzBnPA2O8_yZgA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeDSk7XAOzBnPA2O8_yZgA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeDSk7XAOzBnPA2O8_yZgA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KeDSk7XAOzBnPA2O8_yZgA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KeDSk7XAOzBnPA2O8_yZgA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="少年派的奇幻漂流 电影 李安 冒险 奇幻">
           <a class="cover c16" href="https://pan.xunlei.com/s/VP8Kcm8_H2bp5EDQe-wMiCp4A1" target="_blank" rel="noopener noreferrer" aria-label="打开少年派的奇幻漂流的迅雷链接"><img src="posters/shaonianpaideqihuanpiaoliu.jpg" alt="少年派的奇幻漂流海报" loading="lazy"><span class="cat">电影</span><span class="big">少年派的奇幻漂流</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1119,7 +1129,7 @@
             <div class="desc">李安执导的奥斯卡获奖片，少年与老虎的海上漂流，豆瓣 9.1 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kcm8_H2bp5EDQe-wMiCp4A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kcm8_H2bp5EDQe-wMiCp4A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kcm8_H2bp5EDQe-wMiCp4A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kcm8_H2bp5EDQe-wMiCp4A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kcm8_H2bp5EDQe-wMiCp4A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kcm8_H2bp5EDQe-wMiCp4A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="一代宗师 电影 王家卫 武侠">
           <a class="cover c1" href="https://pan.xunlei.com/s/VP8KciRxHiTa-h6KBhrNbTy-A1" target="_blank" rel="noopener noreferrer" aria-label="打开一代宗师的迅雷链接"><img src="posters/yidaizongshi.jpg" alt="一代宗师海报" loading="lazy"><span class="cat">电影</span><span class="big">一代宗师</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1127,7 +1137,7 @@
             <div class="desc">王家卫执导的武侠片，梁朝伟、章子怡主演，宫二先生的传奇。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KciRxHiTa-h6KBhrNbTy-A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KciRxHiTa-h6KBhrNbTy-A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KciRxHiTa-h6KBhrNbTy-A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KciRxHiTa-h6KBhrNbTy-A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KciRxHiTa-h6KBhrNbTy-A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KciRxHiTa-h6KBhrNbTy-A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="一九四二 电影 冯小刚 历史 战争">
           <a class="cover c2" href="https://pan.xunlei.com/s/VP8Kcf-PFrU2NJLMpdr2QQinA1" target="_blank" rel="noopener noreferrer" aria-label="打开一九四二的迅雷链接"><img src="posters/yijiusier.jpg" alt="一九四二海报" loading="lazy"><span class="cat">电影</span><span class="big">一九四二</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1135,7 +1145,7 @@
             <div class="desc">冯小刚执导的灾难题材史诗片，豆瓣 8.1 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kcf-PFrU2NJLMpdr2QQinA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kcf-PFrU2NJLMpdr2QQinA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kcf-PFrU2NJLMpdr2QQinA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kcf-PFrU2NJLMpdr2QQinA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kcf-PFrU2NJLMpdr2QQinA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kcf-PFrU2NJLMpdr2QQinA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="玛丽和麦克斯 电影 动画">
           <a class="cover c3" href="https://pan.xunlei.com/s/VP8KcbZx0dF4yvRX4kT3mEOZA1" target="_blank" rel="noopener noreferrer" aria-label="打开玛丽和麦克斯的迅雷链接"><img src="posters/malihemaikesi.jpg" alt="玛丽和麦克斯海报" loading="lazy"><span class="cat">电影</span><span class="big">玛丽和麦克斯</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1143,7 +1153,7 @@
             <div class="desc">豆瓣 8.9 分的黏土动画，澳洲小女孩与纽约大叔的笔友情。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcbZx0dF4yvRX4kT3mEOZA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcbZx0dF4yvRX4kT3mEOZA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcbZx0dF4yvRX4kT3mEOZA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcbZx0dF4yvRX4kT3mEOZA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcbZx0dF4yvRX4kT3mEOZA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcbZx0dF4yvRX4kT3mEOZA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="不能说的秘密 电影 周杰伦 爱情 奇幻">
           <a class="cover c4" href="https://pan.xunlei.com/s/VP8KcYrLE8MJtfn2FqsbPsCxA1" target="_blank" rel="noopener noreferrer" aria-label="打开不能说的秘密的迅雷链接"><img src="posters/bunengshuodemimi.jpg" alt="不能说的秘密海报" loading="lazy"><span class="cat">电影</span><span class="big">不能说的秘密</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1151,7 +1161,7 @@
             <div class="desc">周杰伦自导自演的青春爱情片，钢琴与穿越的经典。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcYrLE8MJtfn2FqsbPsCxA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcYrLE8MJtfn2FqsbPsCxA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcYrLE8MJtfn2FqsbPsCxA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcYrLE8MJtfn2FqsbPsCxA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcYrLE8MJtfn2FqsbPsCxA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcYrLE8MJtfn2FqsbPsCxA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="地心历险记 电影 冒险">
           <a class="cover c7" href="https://pan.xunlei.com/s/VP8KcNNbbAMdiZ8EaStKr1D1A1" target="_blank" rel="noopener noreferrer" aria-label="打开地心历险记的迅雷链接"><img src="posters/dixinlixianji.jpg" alt="地心历险记海报" loading="lazy"><span class="cat">电影</span><span class="big">地心历险记</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1159,7 +1169,7 @@
             <div class="desc">改编自凡尔纳名著的冒险大片，地心世界的奇幻探险。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcNNbbAMdiZ8EaStKr1D1A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcNNbbAMdiZ8EaStKr1D1A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcNNbbAMdiZ8EaStKr1D1A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcNNbbAMdiZ8EaStKr1D1A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcNNbbAMdiZ8EaStKr1D1A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcNNbbAMdiZ8EaStKr1D1A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="风云雄霸天下 电影 武侠">
           <a class="cover c8" href="https://pan.xunlei.com/s/VP8KcJjtCcSHc3KggRUsJdm1A1" target="_blank" rel="noopener noreferrer" aria-label="打开风云雄霸天下的迅雷链接"><img src="posters/fengyunxiongbatianxia.jpg" alt="风云雄霸天下海报" loading="lazy"><span class="cat">电影</span><span class="big">风云雄霸天下</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1167,7 +1177,7 @@
             <div class="desc">郭富城、郑伊健主演的港漫改编武侠片，聂风步惊云的江湖传奇。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcJjtCcSHc3KggRUsJdm1A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcJjtCcSHc3KggRUsJdm1A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcJjtCcSHc3KggRUsJdm1A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcJjtCcSHc3KggRUsJdm1A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcJjtCcSHc3KggRUsJdm1A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcJjtCcSHc3KggRUsJdm1A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="跛豪 电影 黑帮">
           <a class="cover c9" href="https://pan.xunlei.com/s/VP8KcHFrWVEcVxtuQresluzCA1" target="_blank" rel="noopener noreferrer" aria-label="打开跛豪的迅雷链接"><img src="posters/bohao.jpg" alt="跛豪海报" loading="lazy"><span class="cat">电影</span><span class="big">跛豪</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1175,7 +1185,7 @@
             <div class="desc">吕良伟主演的香港黑帮传记片，一代枭雄的崛起与陨落。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcHFrWVEcVxtuQresluzCA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcHFrWVEcVxtuQresluzCA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcHFrWVEcVxtuQresluzCA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcHFrWVEcVxtuQresluzCA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcHFrWVEcVxtuQresluzCA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcHFrWVEcVxtuQresluzCA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="流浪者之歌 电影 文艺">
           <a class="cover c10" href="https://pan.xunlei.com/s/VP8KcDHC9-0a24W6PEleIJVTA1" target="_blank" rel="noopener noreferrer" aria-label="打开流浪者之歌的迅雷链接"><img src="posters/liulangzhezhige.jpg" alt="流浪者之歌海报" loading="lazy"><span class="cat">电影</span><span class="big">流浪者之歌</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1183,7 +1193,7 @@
             <div class="desc">文艺剧情片，流浪者的生命之歌。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcDHC9-0a24W6PEleIJVTA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcDHC9-0a24W6PEleIJVTA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcDHC9-0a24W6PEleIJVTA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcDHC9-0a24W6PEleIJVTA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcDHC9-0a24W6PEleIJVTA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcDHC9-0a24W6PEleIJVTA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="背靠背脸对脸 电影 喜剧">
           <a class="cover c11" href="https://pan.xunlei.com/s/VP8KcAHGab6QSpfjmU8hEQI-A1" target="_blank" rel="noopener noreferrer" aria-label="打开背靠背，脸对脸的迅雷链接"><img src="posters/beikaobeilianduilian.jpg" alt="背靠背，脸对脸海报" loading="lazy"><span class="cat">电影</span><span class="big">背靠背，脸对脸</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1191,7 +1201,7 @@
             <div class="desc">豆瓣 8.6 分的国产讽刺喜剧，牛振华主演，体制众生相。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KcAHGab6QSpfjmU8hEQI-A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KcAHGab6QSpfjmU8hEQI-A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcAHGab6QSpfjmU8hEQI-A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcAHGab6QSpfjmU8hEQI-A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KcAHGab6QSpfjmU8hEQI-A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KcAHGab6QSpfjmU8hEQI-A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="武状元苏乞儿 电影 周星驰 喜剧 武侠">
           <a class="cover c12" href="https://pan.xunlei.com/s/VP8Kc7N5FrU2NJLMpdr2Q-lOA1" target="_blank" rel="noopener noreferrer" aria-label="打开武状元苏乞儿的迅雷链接"><img src="posters/wuzhuangyuansuqier.jpg" alt="武状元苏乞儿海报" loading="lazy"><span class="cat">电影</span><span class="big">武状元苏乞儿</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1199,7 +1209,7 @@
             <div class="desc">周星驰主演的经典喜剧，丐帮帮主苏灿的逆袭人生。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kc7N5FrU2NJLMpdr2Q-lOA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kc7N5FrU2NJLMpdr2Q-lOA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc7N5FrU2NJLMpdr2Q-lOA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc7N5FrU2NJLMpdr2Q-lOA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc7N5FrU2NJLMpdr2Q-lOA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc7N5FrU2NJLMpdr2Q-lOA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="心花路放 电影 喜剧 公路">
           <a class="cover c15" href="https://pan.xunlei.com/s/VP8Kc-XAzCoXq6o9OZ9UFvU_A1" target="_blank" rel="noopener noreferrer" aria-label="打开心花路放的迅雷链接"><img src="posters/xinhualufang.jpg" alt="心花路放海报" loading="lazy"><span class="cat">电影</span><span class="big">心花路放</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1207,7 +1217,7 @@
             <div class="desc">宁浩执导的公路喜剧，黄渤、徐峥主演，笑泪交织的治愈之旅。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kc-XAzCoXq6o9OZ9UFvU_A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kc-XAzCoXq6o9OZ9UFvU_A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc-XAzCoXq6o9OZ9UFvU_A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc-XAzCoXq6o9OZ9UFvU_A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kc-XAzCoXq6o9OZ9UFvU_A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kc-XAzCoXq6o9OZ9UFvU_A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="寒战 电影 警匪">
           <a class="cover c16" href="https://pan.xunlei.com/s/VP8Kby2u8w-_i_LWe1-eLkV2A1" target="_blank" rel="noopener noreferrer" aria-label="打开寒战的迅雷链接"><img src="posters/hanzhan.jpg" alt="寒战海报" loading="lazy"><span class="cat">电影</span><span class="big">寒战</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1215,7 +1225,7 @@
             <div class="desc">香港警匪片巅峰之作，豆瓣 7.7 分，警队高层博弈。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kby2u8w-_i_LWe1-eLkV2A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kby2u8w-_i_LWe1-eLkV2A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kby2u8w-_i_LWe1-eLkV2A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kby2u8w-_i_LWe1-eLkV2A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kby2u8w-_i_LWe1-eLkV2A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kby2u8w-_i_LWe1-eLkV2A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="人在囧途 电影 喜剧">
           <a class="cover c1" href="https://pan.xunlei.com/s/VP8Kbv1hOIcNGlul5sI6wx_iA1" target="_blank" rel="noopener noreferrer" aria-label="打开人在囧途的迅雷链接"><img src="posters/renzaijiongtu.jpg" alt="人在囧途海报" loading="lazy"><span class="cat">电影</span><span class="big">人在囧途</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1223,7 +1233,7 @@
             <div class="desc">徐峥、王宝强主演的春运喜剧，囧途系列开篇。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kbv1hOIcNGlul5sI6wx_iA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kbv1hOIcNGlul5sI6wx_iA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kbv1hOIcNGlul5sI6wx_iA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kbv1hOIcNGlul5sI6wx_iA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kbv1hOIcNGlul5sI6wx_iA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kbv1hOIcNGlul5sI6wx_iA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="窃听风云 电影 犯罪">
           <a class="cover c2" href="https://pan.xunlei.com/s/VP8KbsbdWVEcVxtuQreslbwQA1" target="_blank" rel="noopener noreferrer" aria-label="打开窃听风云的迅雷链接"><img src="posters/qietingfengyun.jpg" alt="窃听风云海报" loading="lazy"><span class="cat">电影</span><span class="big">窃听风云</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1231,7 +1241,7 @@
             <div class="desc">古天乐、刘青云、吴彦祖主演的港产犯罪片，窃听引发的连锁风波。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbsbdWVEcVxtuQreslbwQA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbsbdWVEcVxtuQreslbwQA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbsbdWVEcVxtuQreslbwQA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbsbdWVEcVxtuQreslbwQA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbsbdWVEcVxtuQreslbwQA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbsbdWVEcVxtuQreslbwQA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="色戒 电影 李安 谍战 爱情">
           <a class="cover c3" href="https://pan.xunlei.com/s/VP8KbptbOuOPFIGxXiDwnjolA1" target="_blank" rel="noopener noreferrer" aria-label="打开色，戒的迅雷链接"><img src="posters/sejie.jpg" alt="色，戒海报" loading="lazy"><span class="cat">电影</span><span class="big">色，戒</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1239,7 +1249,7 @@
             <div class="desc">李安执导的谍战爱情片，梁朝伟、汤唯主演，豆瓣 8.6 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbptbOuOPFIGxXiDwnjolA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbptbOuOPFIGxXiDwnjolA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbptbOuOPFIGxXiDwnjolA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbptbOuOPFIGxXiDwnjolA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbptbOuOPFIGxXiDwnjolA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbptbOuOPFIGxXiDwnjolA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="好奇害死猫 电影 悬疑">
           <a class="cover c4" href="https://pan.xunlei.com/s/VP8Kbmcc0dF4yvRX4kT3lSnAA1" target="_blank" rel="noopener noreferrer" aria-label="打开好奇害死猫的迅雷链接"><img src="posters/haoqihaisimao.jpg" alt="好奇害死猫海报" loading="lazy"><span class="cat">电影</span><span class="big">好奇害死猫</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1247,7 +1257,7 @@
             <div class="desc">刘嘉玲、胡军主演的都市悬疑片，豆瓣 7.4 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kbmcc0dF4yvRX4kT3lSnAA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kbmcc0dF4yvRX4kT3lSnAA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kbmcc0dF4yvRX4kT3lSnAA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kbmcc0dF4yvRX4kT3lSnAA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kbmcc0dF4yvRX4kT3lSnAA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kbmcc0dF4yvRX4kT3lSnAA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="落叶归根 电影 喜剧 公路">
           <a class="cover c5" href="https://pan.xunlei.com/s/VP8Kbjj8NYWsLoEKC1ShF41YA1" target="_blank" rel="noopener noreferrer" aria-label="打开落叶归根的迅雷链接"><img src="posters/luoyeguigen.jpg" alt="落叶归根海报" loading="lazy"><span class="cat">电影</span><span class="big">落叶归根</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1255,7 +1265,7 @@
             <div class="desc">赵本山主演的公路喜剧，老汉千里背尸还乡的温情故事。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8Kbjj8NYWsLoEKC1ShF41YA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8Kbjj8NYWsLoEKC1ShF41YA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kbjj8NYWsLoEKC1ShF41YA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kbjj8NYWsLoEKC1ShF41YA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8Kbjj8NYWsLoEKC1ShF41YA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8Kbjj8NYWsLoEKC1ShF41YA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="超凡蜘蛛侠 电影 漫威">
           <a class="cover c6" href="https://pan.xunlei.com/s/VP8KbUALlKFDEpM3RhzyTs7_A1" target="_blank" rel="noopener noreferrer" aria-label="打开超凡蜘蛛侠的迅雷链接"><img src="posters/chaofanzhizhuxia.jpg" alt="超凡蜘蛛侠海报" loading="lazy"><span class="cat">电影</span><span class="big">超凡蜘蛛侠</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1263,7 +1273,7 @@
             <div class="desc">安德鲁·加菲尔德版蜘蛛侠，漫威超英重启之作。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbUALlKFDEpM3RhzyTs7_A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbUALlKFDEpM3RhzyTs7_A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbUALlKFDEpM3RhzyTs7_A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbUALlKFDEpM3RhzyTs7_A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbUALlKFDEpM3RhzyTs7_A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbUALlKFDEpM3RhzyTs7_A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="美国队长 电影 漫威">
           <a class="cover c7" href="https://pan.xunlei.com/s/VP8KbRHtFrU2NJLMpdr2PKMcA1" target="_blank" rel="noopener noreferrer" aria-label="打开美国队长的迅雷链接"><img src="posters/meiguoduizhang.jpg" alt="美国队长海报" loading="lazy"><span class="cat">电影</span><span class="big">美国队长</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1271,7 +1281,7 @@
             <div class="desc">漫威美国队长首部曲，史蒂夫·罗杰斯的起源故事。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbRHtFrU2NJLMpdr2PKMcA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbRHtFrU2NJLMpdr2PKMcA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbRHtFrU2NJLMpdr2PKMcA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbRHtFrU2NJLMpdr2PKMcA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbRHtFrU2NJLMpdr2PKMcA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbRHtFrU2NJLMpdr2PKMcA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="丁丁历险记 电影 动画 冒险">
           <a class="cover c8" href="https://pan.xunlei.com/s/VP8KbNnnyTC5pQ6lkK9HmdsTA1" target="_blank" rel="noopener noreferrer" aria-label="打开丁丁历险记的迅雷链接"><img src="posters/dingdinglixianji.jpg" alt="丁丁历险记海报" loading="lazy"><span class="cat">电影</span><span class="big">丁丁历险记</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1279,7 +1289,7 @@
             <div class="desc">斯皮尔伯格执导的 3D 动画冒险片，丁丁与白雪的寻宝之旅。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbNnnyTC5pQ6lkK9HmdsTA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbNnnyTC5pQ6lkK9HmdsTA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbNnnyTC5pQ6lkK9HmdsTA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbNnnyTC5pQ6lkK9HmdsTA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbNnnyTC5pQ6lkK9HmdsTA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbNnnyTC5pQ6lkK9HmdsTA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="爱丽丝梦游仙境 电影 奇幻">
           <a class="cover c9" href="https://pan.xunlei.com/s/VP8KbLCkpRrSA7e4x5r_r8p-A1" target="_blank" rel="noopener noreferrer" aria-label="打开爱丽丝梦游仙境的迅雷链接"><img src="posters/ailisimengyouxianjing.jpg" alt="爱丽丝梦游仙境海报" loading="lazy"><span class="cat">电影</span><span class="big">爱丽丝梦游仙境</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1287,7 +1297,7 @@
             <div class="desc">蒂姆·波顿执导的奇幻大片，约翰尼·德普饰演疯帽子。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbLCkpRrSA7e4x5r_r8p-A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbLCkpRrSA7e4x5r_r8p-A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbLCkpRrSA7e4x5r_r8p-A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbLCkpRrSA7e4x5r_r8p-A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbLCkpRrSA7e4x5r_r8p-A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbLCkpRrSA7e4x5r_r8p-A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="驯龙高手 电影 动画">
           <a class="cover c10" href="https://pan.xunlei.com/s/VP8KbIebJtv2gNKuJF8clMumA1" target="_blank" rel="noopener noreferrer" aria-label="打开驯龙高手的迅雷链接"><img src="posters/xunlonggaoshou.jpg" alt="驯龙高手海报" loading="lazy"><span class="cat">电影</span><span class="big">驯龙高手</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1295,7 +1305,7 @@
             <div class="desc">梦工场经典动画，小嗝嗝与没牙仔的友情传奇，豆瓣 8.7 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbIebJtv2gNKuJF8clMumA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbIebJtv2gNKuJF8clMumA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbIebJtv2gNKuJF8clMumA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbIebJtv2gNKuJF8clMumA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbIebJtv2gNKuJF8clMumA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbIebJtv2gNKuJF8clMumA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="国王的演讲 电影 奥斯卡 剧情 历史">
           <a class="cover c11" href="https://pan.xunlei.com/s/VP8KbG5MJuPRXk1GoU0O3nLOA1" target="_blank" rel="noopener noreferrer" aria-label="打开国王的演讲的迅雷链接"><img src="posters/guowangdeyanjiang.jpg" alt="国王的演讲海报" loading="lazy"><span class="cat">电影</span><span class="big">国王的演讲</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1303,7 +1313,7 @@
             <div class="desc">奥斯卡最佳影片，口吃国王的励志演讲，豆瓣 8.9 分。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbG5MJuPRXk1GoU0O3nLOA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbG5MJuPRXk1GoU0O3nLOA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbG5MJuPRXk1GoU0O3nLOA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbG5MJuPRXk1GoU0O3nLOA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbG5MJuPRXk1GoU0O3nLOA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbG5MJuPRXk1GoU0O3nLOA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="汽车总动员 电影 动画 皮克斯">
           <a class="cover c12" href="https://pan.xunlei.com/s/VP8KbBg_sbBh_xCWmzWI98MLA1" target="_blank" rel="noopener noreferrer" aria-label="打开汽车总动员的迅雷链接"><img src="posters/qichezongdongyuan.jpg" alt="汽车总动员海报" loading="lazy"><span class="cat">电影</span><span class="big">汽车总动员</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1311,7 +1321,7 @@
             <div class="desc">皮克斯经典动画，闪电麦昆的赛车成长故事，合家欢首选。</div>
           <div class="badges"><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KbBg_sbBh_xCWmzWI98MLA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KbBg_sbBh_xCWmzWI98MLA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbBg_sbBh_xCWmzWI98MLA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbBg_sbBh_xCWmzWI98MLA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KbBg_sbBh_xCWmzWI98MLA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KbBg_sbBh_xCWmzWI98MLA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
                 <article class="card" data-cat="movie" data-sub="old" data-search="杀死比尔 血色全传 2011 电影 动作 犯罪">
           <a class="cover c5" href="https://pan.xunlei.com/s/VP8KmywH3Xt92Yy52-2GIJGfA1" target="_blank" rel="noopener noreferrer" aria-label="打开杀死比尔的迅雷链接"><img src="posters/shasibier.jpg" alt="杀死比尔海报" loading="lazy"><span class="cat">电影</span><span class="big">杀死比尔</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1319,7 +1329,7 @@
             <div class="desc">2011 年《血色全传》合集版，第一部+第二部合为一部，4K DV，44.3GB，豆瓣 8.7 分。</div>
           <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KmywH3Xt92Yy52-2GIJGfA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KmywH3Xt92Yy52-2GIJGfA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KmywH3Xt92Yy52-2GIJGfA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KmywH3Xt92Yy52-2GIJGfA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KmywH3Xt92Yy52-2GIJGfA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KmywH3Xt92Yy52-2GIJGfA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
                 <article class="card" data-cat="movie" data-sub="old" data-search="十面埋伏 2004 电影 武侠 爱情">
           <a class="cover c12" href="https://pan.xunlei.com/s/VP8KoJ_yMVhazsYKUGrMBeWwA1" target="_blank" rel="noopener noreferrer" aria-label="打开十面埋伏的迅雷链接"><img src="posters/shimianmaifu.jpg" alt="十面埋伏海报" loading="lazy"><span class="cat">电影</span><span class="big">十面埋伏</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1327,7 +1337,7 @@
             <div class="desc">2004 年张艺谋武侠爱情片，1080p REMUX，28.5GB，豆瓣 6.4 分（23 万人评价，热度高）。</div>
           <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KoJ_yMVhazsYKUGrMBeWwA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KoJ_yMVhazsYKUGrMBeWwA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KoJ_yMVhazsYKUGrMBeWwA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KoJ_yMVhazsYKUGrMBeWwA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KoJ_yMVhazsYKUGrMBeWwA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KoJ_yMVhazsYKUGrMBeWwA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
       </div>
             <article class="card" data-cat="movie" data-sub="old" data-search="记忆碎片 2000 电影 悬疑 犯罪">
@@ -1336,7 +1346,7 @@
             <div class="desc">2000 年克里斯托弗·诺兰悬疑犯罪片，1080p REMUX，31.8GB，豆瓣 8.7 分。</div>
           <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KwNXbxtGSPXkn6oSSzmzwA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KwNXbxtGSPXkn6oSSzmzwA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KwNXbxtGSPXkn6oSSzmzwA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KwNXbxtGSPXkn6oSSzmzwA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KwNXbxtGSPXkn6oSSzmzwA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KwNXbxtGSPXkn6oSSzmzwA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="芝加哥 2002 电影 歌舞 犯罪">
           <a class="cover c7" href="https://pan.xunlei.com/s/VP8KweGfVZHXKssiMflrTfooA1" target="_blank" rel="noopener noreferrer" aria-label="打开芝加哥的迅雷链接"><img src="posters/zhijiage.jpg" alt="芝加哥海报" loading="lazy"><span class="cat">电影</span><span class="big">芝加哥</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1344,7 +1354,7 @@
             <div class="desc">2002 年歌舞犯罪片，1080p REMUX，29.2GB，豆瓣 8.9 分。</div>
           <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8KweGfVZHXKssiMflrTfooA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8KweGfVZHXKssiMflrTfooA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KweGfVZHXKssiMflrTfooA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KweGfVZHXKssiMflrTfooA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8KweGfVZHXKssiMflrTfooA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8KweGfVZHXKssiMflrTfooA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="哈利波特与密室 2002 电影 奇幻 冒险">
           <a class="cover c2" href="https://pan.xunlei.com/s/VP8L0eB3FrU2NJLMpdr2p7NcA1" target="_blank" rel="noopener noreferrer" aria-label="打开哈利波特与密室的迅雷链接"><img src="posters/haliboteyumishi.jpg" alt="哈利波特与密室海报" loading="lazy"><span class="cat">电影</span><span class="big">哈利波特与密室</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1352,7 +1362,7 @@
             <div class="desc">2002 年哈利波特系列第二部，密室开启、蛇怪现身，YIFY 1080p，2.1GB，豆瓣 8.1 分。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8L0eB3FrU2NJLMpdr2p7NcA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8L0eB3FrU2NJLMpdr2p7NcA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0eB3FrU2NJLMpdr2p7NcA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0eB3FrU2NJLMpdr2p7NcA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0eB3FrU2NJLMpdr2p7NcA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0eB3FrU2NJLMpdr2p7NcA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="哈利波特与阿兹卡班的囚徒 2004 电影 奇幻 冒险">
           <a class="cover c5" href="https://pan.xunlei.com/s/VP8L0gzpWVEcVxtuQretB4dzA1" target="_blank" rel="noopener noreferrer" aria-label="打开哈利波特与阿兹卡班的囚徒的迅雷链接"><img src="posters/haliboteyuazikabandeqiutu.jpg" alt="哈利波特与阿兹卡班的囚徒海报" loading="lazy"><span class="cat">电影</span><span class="big">哈利波特与阿兹卡班的囚徒</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1360,7 +1370,7 @@
             <div class="desc">2004 年哈利波特系列第三部，小天狼星越狱、摄魂怪来袭，1080p HDR10，7.8GB，豆瓣 8.7 分。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8L0gzpWVEcVxtuQretB4dzA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8L0gzpWVEcVxtuQretB4dzA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0gzpWVEcVxtuQretB4dzA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0gzpWVEcVxtuQretB4dzA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0gzpWVEcVxtuQretB4dzA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0gzpWVEcVxtuQretB4dzA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="指环王1 护戒使者 2001 电影 奇幻 冒险">
           <a class="cover c6" href="https://pan.xunlei.com/s/VP8L0jVuJtv2gNKuJF8dBrWOA1" target="_blank" rel="noopener noreferrer" aria-label="打开指环王1：护戒使者的迅雷链接"><img src="posters/zhihuanwang1hujieshizhe.jpg" alt="指环王1：护戒使者海报" loading="lazy"><span class="cat">电影</span><span class="big">指环王1：护戒使者</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1368,7 +1378,7 @@
             <div class="desc">2001 年魔戒三部曲开篇，护戒小队踏上征程，加长版 1080p，8.7GB，豆瓣 8.9 分。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8L0jVuJtv2gNKuJF8dBrWOA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8L0jVuJtv2gNKuJF8dBrWOA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0jVuJtv2gNKuJF8dBrWOA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0jVuJtv2gNKuJF8dBrWOA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0jVuJtv2gNKuJF8dBrWOA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0jVuJtv2gNKuJF8dBrWOA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="指环王3 王者归来 2003 电影 奇幻 冒险">
           <a class="cover c9" href="https://pan.xunlei.com/s/VP8L0lqX4ukLkOPVuOJaeaqEA1" target="_blank" rel="noopener noreferrer" aria-label="打开指环王3：王者归来的迅雷链接"><img src="posters/zhihuanwang3wangzheguilai.jpg" alt="指环王3：王者归来海报" loading="lazy"><span class="cat">电影</span><span class="big">指环王3：王者归来</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1376,7 +1386,7 @@
             <div class="desc">2003 年魔戒三部曲终章，刚铎之战、魔君覆灭，加长版 1080p，3.7GB，豆瓣 8.7 分。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8L0lqX4ukLkOPVuOJaeaqEA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8L0lqX4ukLkOPVuOJaeaqEA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0lqX4ukLkOPVuOJaeaqEA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0lqX4ukLkOPVuOJaeaqEA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0lqX4ukLkOPVuOJaeaqEA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0lqX4ukLkOPVuOJaeaqEA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="无间道 2002 电影 警匪 犯罪">
           <a class="cover c10" href="https://pan.xunlei.com/s/VP8L0oYi7XAOzBnPA2O8yQzIA1" target="_blank" rel="noopener noreferrer" aria-label="打开无间道的迅雷链接"><img src="posters/wujiandao.jpg" alt="无间道海报" loading="lazy"><span class="cat">电影</span><span class="big">无间道</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1384,7 +1394,7 @@
             <div class="desc">2002 年香港警匪经典，刘德华、梁朝伟双雄对决，国语重制版 1080p，1.6GB，豆瓣 8.9 分。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8L0oYi7XAOzBnPA2O8yQzIA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8L0oYi7XAOzBnPA2O8yQzIA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0oYi7XAOzBnPA2O8yQzIA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0oYi7XAOzBnPA2O8yQzIA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0oYi7XAOzBnPA2O8yQzIA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0oYi7XAOzBnPA2O8yQzIA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="蜘蛛侠2 2004 电影 科幻 动作">
           <a class="cover c12" href="https://pan.xunlei.com/s/VP8L0t5x2hkbjZ_J6_Nucsw1A1" target="_blank" rel="noopener noreferrer" aria-label="打开蜘蛛侠2的迅雷链接"><img src="posters/zhizhuxia2.jpg" alt="蜘蛛侠2海报" loading="lazy"><span class="cat">电影</span><span class="big">蜘蛛侠2</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1392,7 +1402,7 @@
             <div class="desc">2004 年蜘蛛侠系列第二部，章鱼博士登场，1080p，7.1GB，豆瓣 7.6 分。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8L0t5x2hkbjZ_J6_Nucsw1A1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8L0t5x2hkbjZ_J6_Nucsw1A1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0t5x2hkbjZ_J6_Nucsw1A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0t5x2hkbjZ_J6_Nucsw1A1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0t5x2hkbjZ_J6_Nucsw1A1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0t5x2hkbjZ_J6_Nucsw1A1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
         <article class="card" data-cat="movie" data-sub="old" data-search="黑客帝国2 重装上阵 2003 电影 科幻 动作">
           <a class="cover c13" href="https://pan.xunlei.com/s/VP8L0vln0DjkpRcAVNA61meIA1" target="_blank" rel="noopener noreferrer" aria-label="打开黑客帝国2：重装上阵的迅雷链接"><img src="posters/heikediguo2zhongzhuangshangzhen.jpg" alt="黑客帝国2：重装上阵海报" loading="lazy"><span class="cat">电影</span><span class="big">黑客帝国2：重装上阵</span><span class="hint">迅雷下载 ↗</span></a>
@@ -1400,7 +1410,7 @@
             <div class="desc">2003 年黑客帝国三部曲第二部，尼奥觉醒、锡安保卫战，WEBRip 1080p，7.0GB，豆瓣 8.0 分。</div>
           <div class="badges"><span class="badge">磁力txt</span><span class="badge ok">已存</span></div>
           <a class="url" href="https://pan.xunlei.com/s/VP8L0vln0DjkpRcAVNA61meIA1" target="_blank" rel="noopener noreferrer">迅雷：pan.xunlei.com/s/VP8L0vln0DjkpRcAVNA61meIA1</a>
-          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0vln0DjkpRcAVNA61meIA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0vln0DjkpRcAVNA61meIA1">复制迅雷</button></div></div>
+          <div class="actions"><a class="open-btn" href="https://pan.xunlei.com/s/VP8L0vln0DjkpRcAVNA61meIA1" target="_blank" rel="noopener noreferrer">迅雷下载</a><button class="copy-btn" type="button" data-copy="https://pan.xunlei.com/s/VP8L0vln0DjkpRcAVNA61meIA1">复制迅雷</button><button class="dead-btn" type="button" data-disk="迅雷">链接失效</button></div></div>
         </article>
 </section>
   </main>
@@ -1614,6 +1624,26 @@
     });
   });
 
+  function reportDead(title, disk){
+    var form = document.getElementById("deadlink-form");
+    if (!form) return;
+    document.getElementById("deadTitle").value = title;
+    document.getElementById("deadDisk").value = disk;
+    document.getElementById("deadSubject").value = "链接失效：" + title;
+    form.submit();
+  }
+  main.addEventListener("click", function(e){
+    var btn = e.target.closest ? e.target.closest(".dead-btn") : null;
+    if (!btn) return;
+    var card = btn.closest ? btn.closest(".card") : null;
+    var big = card ? card.querySelector(".big") : null;
+    var title = big ? big.textContent.trim() : "";
+    var disk = btn.getAttribute("data-disk") || "夸克";
+    if (!title) return;
+    if (confirm("确定反馈《" + title + "》的" + disk + "链接已失效吗？")) {
+      reportDead(title, disk);
+    }
+  });
   main.addEventListener("click", function(e){
     var btn = e.target.closest ? e.target.closest(".copy-btn") : null;
     if (!btn) return;
