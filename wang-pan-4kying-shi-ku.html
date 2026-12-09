@@ -123,6 +123,11 @@
   .wait-btn{border:1px dashed var(--line);color:var(--muted);font-size:13px}
 
   .empty{display:none;text-align:center;color:var(--muted);padding:44px 16px;font-size:15px}
+  .empty p{margin:0 0 12px}
+  .empty form{display:flex;gap:8px;max-width:480px;margin:0 auto}
+  .empty input{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
+  .empty input:focus{outline:none;border-color:var(--accent)}
+  .empty button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
   .note{
     margin-top:32px;border:1px solid var(--line);background:var(--panel);
     border-radius:14px;padding:15px;font-size:14px;color:var(--muted);line-height:1.7;
@@ -1203,7 +1208,17 @@
         </article>
 </section>
   </main>
-  <p class="empty" id="empty">没搜到这个片名，换个词试试。</p>
+  <div class="empty" id="empty">
+    <p>没找到这个片，点一下求片，我去帮你找。</p>
+    <form action="https://formsubmit.co/sjh@muse.ai" method="POST">
+      <input type="hidden" name="_subject" value="求片：有人想看新片">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://wangpan4k.github.io/wangpan-4k/wang-pan-4kying-shi-ku.html">
+      <input type="text" name="片名" id="emptyQ" placeholder="片名" required maxlength="100" aria-label="求片片名">
+      <button type="submit">求片</button>
+    </form>
+  </div>
 
   <div class="note">
     <b>待补说明</b><br>
@@ -1245,6 +1260,10 @@
       sec.hidden = !any;
     });
     emptyEl.style.display = shown ? "none" : "block";
+    if (!shown) {
+      var eq = document.getElementById("emptyQ");
+      if (eq) eq.value = qEl.value.trim();
+    }
   }
 
   qEl.addEventListener("input", render);
