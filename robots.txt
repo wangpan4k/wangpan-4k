@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wangpan4k.github.io/wangpan-4k/sitemap.xml
