@@ -65,11 +65,12 @@
   }
   .search.has .clear{display:block}
   .qiupian{margin:2px 0 12px}
-  .qiupian form{display:flex;gap:8px}
+  .qiupian form{display:flex;gap:8px;flex-wrap:wrap}
   .qiupian input{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
   .qiupian input:focus{outline:none;border-color:var(--accent)}
   .qiupian button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
   .qiupian-tip{margin:6px 2px 0;font-size:13px;color:var(--muted)}
+  .qiupian input.src{flex:1 1 100%;height:38px;font-size:14px}
   .qiupian-tip .copy-btn{flex:none;min-height:0;display:inline-flex;padding:3px 10px;font-size:12px;border-radius:7px;vertical-align:middle}
   .series-more{display:none;margin:0 0 14px;padding:12px 14px;border:1px dashed var(--border);border-radius:10px;background:var(--surface-muted)}
   .series-more p{margin:0 0 8px;font-size:14px;color:var(--text)}
@@ -178,6 +179,7 @@
       <input type="hidden" name="_next" value="https://wangpan4k.github.io/wangpan-4k/wang-pan-4kying-shi-ku.html">
       <input type="text" name="片名" placeholder="想看什么片？输入片名，点求片" required maxlength="100" aria-label="求片片名">
       <button type="submit">求片</button>
+      <input type="text" name="来源" class="src" placeholder="从哪知道这个网站的？（选填，比如：抖音、QQ群、朋友推荐）" maxlength="50" aria-label="来源">
     </form>
     <p class="qiupian-tip">提交后一般 1-2 天内上架。</p>
     <p class="qiupian-tip">也可以加我 QQ：<b>1942698936</b>，片子上了我直接告诉你。 <button class="copy-btn" type="button" data-copy="1942698936">复制 QQ 号</button></p>
@@ -523,17 +525,7 @@
             <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/50e3fb4325ee" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/50e3fb4325ee">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效反馈</button></div>
           </div>
         </article>
-        <article class="card" data-cat="drama" data-search="三十而已 2020 43集 豆瓣7.9 都市">
-          <a class="cover c5" href="https://pan.quark.cn/s/907927745c7b" target="_blank" rel="noopener noreferrer" aria-label="打开三十而已的夸克链接"><img src="posters/sanshieryi.jpg" alt="三十而已海报" loading="lazy"><span class="cat">电视剧</span><span class="big">三十而已</span><span class="hint">夸克下载 ↗</span></a>
-          <div class="body">
-            <div class="title"><a href="https://pan.quark.cn/s/907927745c7b" target="_blank" rel="noopener noreferrer">三十而已</a></div>
-            <div class="meta">2020 剧 · 43 集已存 · 豆瓣 7.9</div>
-            <div class="desc">江疏影、童瑶、毛晓彤主演的都市女性题材热剧，豆瓣 7.9 分，1080p 全 43 集已存夸克。</div>
-            <div class="badges"><span class="badge">1080p</span><span class="badge ok">已存</span></div>
-            <a class="url" href="https://pan.quark.cn/s/907927745c7b" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/907927745c7b</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/907927745c7b" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/907927745c7b">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效反馈</button></div>
-          </div>
-        </article>
+        
         <article class="card" data-cat="drama" data-search="大奉打更人 2025 40集 豆瓣7.4 古装">
           <a class="cover c6" href="https://pan.quark.cn/s/7b1319e2e55d" target="_blank" rel="noopener noreferrer" aria-label="打开大奉打更人的夸克链接"><img src="posters/dafengdagengren.jpg" alt="大奉打更人海报" loading="lazy"><span class="cat">电视剧</span><span class="big">大奉打更人</span><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
@@ -787,17 +779,7 @@
             <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/3848cbec2270" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/3848cbec2270">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效反馈</button></div>
           </div>
         </article>
-        <article class="card" data-cat="drama" data-search="安家 2020 全53集 都市">
-          <a class="cover c15" href="https://pan.quark.cn/s/e32a2a936a03" target="_blank" rel="noopener noreferrer" aria-label="打开安家的夸克链接"><img src="posters/anjia.jpg" alt="安家海报" loading="lazy"><span class="cat">电视剧</span><span class="big">安家</span><span class="hint">夸克下载 ↗</span></a>
-          <div class="body">
-            <div class="title"><a href="https://pan.quark.cn/s/e32a2a936a03" target="_blank" rel="noopener noreferrer">安家</a></div>
-            <div class="meta">2020 剧 · 53 集已存</div>
-            <div class="desc">孙俪罗晋演房产中介，都市生活剧。</div>
-            <div class="badges"><span class="badge">4K</span><span class="badge ok">已存</span></div>
-            <a class="url" href="https://pan.quark.cn/s/e32a2a936a03" target="_blank" rel="noopener noreferrer">pan.quark.cn/s/e32a2a936a03</a>
-            <div class="actions"><a class="open-btn" href="https://pan.quark.cn/s/e32a2a936a03" target="_blank" rel="noopener noreferrer">夸克下载</a><button class="copy-btn" type="button" data-copy="https://pan.quark.cn/s/e32a2a936a03">复制链接</button><button class="dead-btn" type="button" data-disk="夸克">链接失效反馈</button></div>
-          </div>
-        </article>
+        
         <article class="card" data-cat="drama" data-search="唐朝诡事录之长安 2022 全36集 古装 悬疑">
           <a class="cover c16" href="https://pan.quark.cn/s/7a48195e5aac" target="_blank" rel="noopener noreferrer" aria-label="打开唐朝诡事录之长安的夸克链接"><img src="posters/tangchaoguishiluzhichangan.jpg" alt="唐朝诡事录之长安海报" loading="lazy"><span class="cat">电视剧</span><span class="big">唐朝诡事录之长安</span><span class="hint">夸克下载 ↗</span></a>
           <div class="body">
