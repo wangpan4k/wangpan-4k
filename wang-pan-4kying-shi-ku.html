@@ -18,15 +18,17 @@
 <title>网盘4K影视库</title>
 <style>
   :root{
-    --bg:#f4f1ea; --panel:#fffdf8; --ink:#1c1a16; --muted:#655f52;
-    --line:#ddd5c3; --accent:#b45309; --accent-ink:#fff7ed;
-    --chip:#efe9db; --ok:#166534; --ok-bg:#dcfce7; --wait:#92400e; --wait-bg:#fef3c7;
+    --bg:#eef3f8; --panel:#ffffff; --ink:#1c1a16; --muted:#5b6b7d;
+    --line:#cfdce9; --accent:#4a90d9; --accent-ink:#ffffff;
+    --chip:#e8f0f8; --ok:#166534; --ok-bg:#dcfce7; --wait:#92400e; --wait-bg:#fef3c7;
+    --req-bg:#e8f2fb; --req-line:#b9d6f2;
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#121110; --panel:#1d1b18; --ink:#f3efe6; --muted:#b3ab9c;
-      --line:#38332a; --accent:#f59e0b; --accent-ink:#1c1405;
-      --chip:#29261f; --ok:#86efac; --ok-bg:#17351f; --wait:#fcd34d; --wait-bg:#3a2c10;
+      --bg:#10161d; --panel:#1a222c; --ink:#eef3f8; --muted:#9db1c4;
+      --line:#2c3a48; --accent:#7cc0f0; --accent-ink:#0a2233;
+      --chip:#1f2a35; --ok:#86efac; --ok-bg:#17351f; --wait:#fcd34d; --wait-bg:#3a2c10;
+      --req-bg:#16283a; --req-line:#2b4a68;
     }
   }
   *{box-sizing:border-box}
@@ -64,19 +66,12 @@
     background:transparent;color:var(--muted);font-size:18px;display:none;
   }
   .search.has .clear{display:block}
-  .qiupian{margin:2px 0 12px}
-  .qiupian form{display:flex;gap:8px;flex-wrap:wrap}
-  .qiupian input{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
-  .qiupian input:focus{outline:none;border-color:var(--accent)}
-  .qiupian button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
-  .qiupian-tip{margin:6px 2px 0;font-size:13px;color:var(--muted)}
-  .qiupian-tip .copy-btn{flex:none;min-height:0;display:inline-flex;padding:3px 10px;font-size:12px;border-radius:7px;vertical-align:middle}
-  .series-more{display:none;margin:0 0 14px;padding:12px 14px;border:1px dashed var(--border);border-radius:10px;background:var(--surface-muted)}
-  .series-more p{margin:0 0 8px;font-size:14px;color:var(--text)}
+  .series-more{display:none;margin:0 0 14px;padding:12px 14px;border:1px dashed var(--line);border-radius:10px;background:var(--chip)}
+  .series-more p{margin:0 0 8px;font-size:14px;color:var(--ink)}
   .series-more form{display:flex;gap:8px}
-  .series-more input[type=text]{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
+  .series-more input[type=text]{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
   .series-more input[type=text]:focus{outline:none;border-color:var(--accent)}
-  .series-more button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
+  .series-more button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);cursor:pointer;white-space:nowrap}
   .series-more .series-list{margin-bottom:10px}
   .tabs{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
   .tab{
@@ -144,16 +139,19 @@
   .dead-btn:hover{color:var(--ink);border-color:var(--muted)}
   .wait-btn{border:1px dashed var(--line);color:var(--muted);font-size:13px}
 
-  .empty{display:none;text-align:center;color:var(--muted);padding:44px 16px;font-size:15px}
-  .empty p{margin:0 0 12px}
+  .empty{display:none;margin-top:10px;border:1px solid var(--req-line);background:var(--req-bg);border-radius:14px;padding:22px 16px;text-align:center;color:var(--ink)}
+  .empty h3{margin:0 0 6px;font-size:19px;font-weight:800}
+  .empty p{margin:0 0 12px;color:var(--muted);font-size:14px}
   .empty form{display:flex;gap:8px;max-width:480px;margin:0 auto}
-  .empty input{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
+  .empty input{flex:1;height:44px;padding:0 14px;font-size:15px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
   .empty input:focus{outline:none;border-color:var(--accent)}
-  .empty button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);cursor:pointer;white-space:nowrap}
+  .empty button{height:44px;padding:0 18px;font-size:15px;border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);cursor:pointer;white-space:nowrap;font-weight:700}
+  .empty .qq{margin:14px 0 0;font-size:13px}
+  .empty .qq .copy-btn{flex:none;min-height:0;display:inline-flex;padding:4px 12px;font-size:13px;border-radius:8px;vertical-align:middle}
   .series{margin-top:14px;text-align:left}
   .series-tip{margin:0 0 8px;font-size:14px}
   .series-list{display:flex;flex-wrap:wrap;gap:8px}
-  .series-list label{display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font-size:14px;cursor:pointer}
+  .series-list label{display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font-size:14px;cursor:pointer}
   .series-list input{accent-color:var(--accent)}
   .note{
     margin-top:32px;border:1px solid var(--line);background:var(--panel);
@@ -170,18 +168,6 @@
     <p class="sub">点卡片或「夸克下载」「迅雷下载」，直接进夸克或迅雷网盘。</p>
   </header>
 
-  <div class="qiupian">
-    <form action="https://formsubmit.co/sjh@muse.ai" method="POST">
-      <input type="hidden" name="_subject" value="求片：有人想看新片">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://wangpan4k.github.io/wangpan-4k/wang-pan-4kying-shi-ku.html">
-      <input type="text" name="片名" placeholder="想看什么片？输入片名，点求片" required maxlength="100" aria-label="求片片名">
-      <button type="submit">求片</button>
-    </form>
-    <p class="qiupian-tip">提交后一般 1-2 天内上架。</p>
-    <p class="qiupian-tip">也可以加我 QQ：<b>1942698936</b>，片子上了我直接告诉你。 <button class="copy-btn" type="button" data-copy="1942698936">复制 QQ 号</button></p>
-  </div>
   <form id="deadlink-form" action="https://formsubmit.co/sjh@muse.ai" method="POST" style="display:none">
     <input type="hidden" name="_subject" id="deadSubject" value="链接失效">
     <input type="hidden" name="_captcha" value="false">
@@ -2817,7 +2803,8 @@
 </section>
   </main>
   <div class="empty" id="empty">
-    <p>没找到这个片，点一下求片，我去帮你找，一般 1-2 天内上架。</p>
+    <h3>没有找到这部片？</h3>
+    <p>点一下求片，我去帮你找，一般 1-2 天内上架。片名已经帮你填好了。</p>
     <form action="https://formsubmit.co/sjh@muse.ai" method="POST">
       <input type="hidden" name="_subject" value="求片：有人想看新片">
       <input type="hidden" name="_captcha" value="false">
@@ -2830,6 +2817,7 @@
       <p class="series-tip">这个系列还有这些部，都勾上了，不想要的取消勾选：</p>
       <div class="series-list" id="seriesList"></div>
     </div>
+    <p class="qq">也可以加我 QQ：<b>1942698936</b>，片子上了我直接告诉你。 <button class="copy-btn" type="button" data-copy="1942698936">复制 QQ 号</button></p>
   </div>
 
   <footer>更新于 2026-12-10</footer>
